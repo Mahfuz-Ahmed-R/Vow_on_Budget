@@ -9,15 +9,19 @@
     "keyFacts": [
       {
         "label": "Modelled Total",
-        "value": "$8,500–$10,000"
+        "value": "$8,500 example"
       },
       {
         "label": "Guest Example",
-        "value": "30–50 guests"
+        "value": "50 guests"
       },
       {
-        "label": "Note",
-        "value": "Prices Vary by City"
+        "label": "Food Per Guest",
+        "value": "~$56 modelled"
+      },
+      {
+        "label": "Theme",
+        "value": "Ivory, pearl, candlelight"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -25,35 +29,79 @@
     "image": "/images/swan-wedding-on-a-budget-romantic-8-500-modelled-plan.webp",
     "imageAlt": "Editorial guide cover for Swan Wedding on a Budget: Romantic $8,500 Modelled Plan",
     "excerpt": "Ivory satin ribbons, pearl accents, candlelight, and a complete itemized $8,500 budget example.",
-    "intro": "Ivory satin ribbons, pearl accents, candlelight, and a complete itemized $8,500 budget example. Below you will find the complete step-by-step plan, practical measurements or estimates, and a printable checklist you can use right away.",
+    "intro": "A swan theme sounds expensive, but the look is mostly ivory fabric, candlelight and one repeated motif. This modelled plan shows an $8,500 example for 50 guests, line by line, so you can see exactly where the money goes — and which lines to cut first if your city costs more.",
     "honestyLabel": "Budget example / modelled plan only — not a real wedding. US average estimates; prices vary widely by city, season, and vendor.",
     "sections": [
       {
-        "heading": "Where the Biggest Savings Come From",
+        "heading": "Why the Swan Look Works on a Small Budget",
         "paragraphs": [
-          "Ivory satin ribbons, pearl accents, candlelight, and a complete itemized $8,500 budget example. Guest count is the single largest lever in any wedding budget because every extra table adds catering, chairs, linens, and centerpieces.",
-          "Choosing a daytime brunch, Friday evening, or public park pavilion can free up thousands without sacrificing warmth."
+          "The swan theme is a colour palette more than a shopping list: ivory, soft white, pearl and warm candlelight. That means plain rental linens, grocery-store white flowers and thrifted glass already match the theme, instead of fighting it. One repeated motif — a small swan silhouette on the welcome sign, menus and favour tags — does the storytelling work that expensive installations do at bigger weddings.",
+          "In this modelled example decor, florals and candles together are only $650 of $8,500 (7.6%). The look survives because candlelight flatters cheap materials: bud vases, taper candles in secondhand holders and satin ribbon read as romantic at dusk, especially in photos."
         ],
         "bullets": [
-          "Order printable stationery locally instead of custom foil printing.",
-          "Delegate one trusted friend as day-of timeline keeper."
+          "Repeat one motif (swan silhouette) on sign, menus and tags",
+          "Choose ivory/white so rentals and grocery flowers match free",
+          "Spend decor money on candlelight quantity, not statement pieces"
         ]
       },
       {
-        "heading": "Realistic DIY Rules",
+        "heading": "Where the $8,500 Actually Goes",
         "paragraphs": [
-          "Pick at most 2 DIY projects (for example, bud-vase centerpieces and welcome signage) and finish them at least 1 week before the wedding."
+          "Venue and food are $5,000 of the $8,500 — about 59%. That ratio is normal, and it is why guest count is the biggest lever: at the modelled $56 per guest for food alone, dropping from 50 to 40 guests saves roughly $560 on catering, plus chairs, linens and favours for ten people. No centrepiece trick saves that much.",
+          "Photography at $1,400 for 4–6 hours is the third-biggest line. A shorter coverage window — ceremony, portraits and the first hour of the reception — is how this example keeps a professional without paying for a full day. Ask photographers for an hourly or half-day rate in writing, and confirm travel fees before signing."
+        ],
+        "bullets": [
+          "Ask: what is included in the venue fee — tables, chairs, kitchen, teardown time?",
+          "Ask caterers: is the per-person price before tax, service charge and rentals?",
+          "Ask photographers: how many edited images, and what is the delivery time?"
+        ]
+      },
+      {
+        "heading": "Building the Look for $650 of Decor",
+        "paragraphs": [
+          "A workable modelled split for the $650 decor line: $180 for bud vases and candle holders bought secondhand, $220 for grocery-store white roses, baby's breath and greenery, $120 for taper and votive candles, $60 for satin ribbon and pearl-look accents, and $70 for printable signage and menus. Those five lines sum to $650, and most of the glass can be resold afterwards.",
+          "Keep arrangements low and repeated rather than tall and varied. Three bud vases with two or three stems each, plus candles, fills a round table for eight without blocking conversation. Test one full table at home, photograph it in evening light, and only then buy quantities for every table."
+        ],
+        "bullets": [
+          "Mock up one table and photograph it before buying in bulk",
+          "Buy glass secondhand; resell it after the wedding",
+          "Order flowers for pickup 1–2 days before, not the morning of"
+        ]
+      },
+      {
+        "heading": "Timing and Vendor Questions That Protect the Budget",
+        "paragraphs": [
+          "Book the venue and caterer first, ideally 9–12 months out for a Saturday, or choose a Friday or Sunday to unlock off-peak pricing. The modelled $2,200 venue line assumes a community hall, park pavilion or off-peak day — a peak-Saturday ballroom in a big city can cost several times that, which is why this is an example, not a quote.",
+          "Before signing anything, confirm open-flame rules (many venues require LED candles), outside-food rules, noise curfews and how many setup/teardown hours are included. Each of those answers can add a rental line you did not budget for."
+        ],
+        "bullets": [
+          "Confirm flame rules before buying real candles",
+          "Confirm setup/teardown hours in the contract",
+          "Get every quote in writing with tax and fees included"
+        ]
+      },
+      {
+        "heading": "Mistakes That Break a Theme Budget",
+        "paragraphs": [
+          "The common failure is buying theme merchandise early — swan figurines, custom napkins, matching robes — before venue and food quotes land. Small themed items feel cheap individually and quietly eat the contingency line. In this plan the contingency sits inside the $700 music, license and contingency line; protect it until the final month.",
+          "The second mistake is DIY scope creep. Pick at most two DIY projects, finish them a week early, and delegate one named person as day-of timeline keeper so the couple is not directing vendors."
+        ],
+        "bullets": [
+          "No theme merchandise until venue + food are signed",
+          "Maximum two DIY projects, done one week early",
+          "Name one timeline keeper who is not in the wedding party"
         ]
       }
     ],
     "checklist": [
-      "Set your firm total budget and maximum guest count first",
-      "Book venue and catering (usually 55–60% of total) before decor",
-      "Confirm venue rules on outside food, open flames, and teardown time",
-      "Keep a 5–10% contingency line for taxes, tips, and last-minute rentals"
+      "Cap the guest list at 50 before booking anything",
+      "Get written venue + catering quotes (modelled $5,000 combined here)",
+      "Order printable stationery instead of foil printing",
+      "Buy bud vases and candle holders secondhand, resell after",
+      "Keep the $700 music/license/contingency line untouched until the final month"
     ],
     "table": {
-      "caption": "Modelled $8,500 Budget Wedding Breakdown (50 Guests Example)",
+      "caption": "Modelled $8,500 Swan Wedding Breakdown (50 Guests Example)",
       "headers": [
         "Category",
         "Modelled Amount",
@@ -71,10 +119,10 @@
           "Food & Non-Alcoholic Drinks",
           "$2,800",
           "32.9%",
-          "Drop-off buffet catering (~$56/guest)"
+          "Drop-off buffet catering (~$56/guest x 50)"
         ],
         [
-          "Photography (4–6 hrs)",
+          "Photography (4-6 hrs)",
           "$1,400",
           "16.5%",
           "Ceremony + portraits + key reception moments"
@@ -101,23 +149,23 @@
           "TOTAL",
           "$8,500",
           "100%",
-          "All categories verified to sum to $8,500"
+          "Lines above sum to $8,500"
         ]
       ],
-      "footnote": "Modelled planning example. Always request written quotes from local vendors before locking a budget."
+      "footnote": "Modelled planning example only — not a real wedding. Always request written quotes from local vendors before locking a budget."
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Swan Wedding on a Budget?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "Is $8,500 realistic for a swan-themed wedding?",
+        "a": "It is a modelled example for 50 guests with a hall or pavilion venue and drop-off catering. In high-cost cities the same plan can run much higher; use the percentages, not the dollars, and replace each line with a written local quote."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "How many guests does this budget assume?",
+        "a": "50 guests. Food is modelled at about $56 per guest ($2,800 total). Cutting to 40 guests saves roughly $560 on food alone in this example."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "What if my venue bans real candles?",
+        "a": "Use LED taper and votive candles inside the same glass holders. The modelled $120 candle line covers LED versions, and you remove the fire-rule risk entirely."
       }
     ],
     "relatedSlugs": [
@@ -135,16 +183,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Modelled Total",
-        "value": "$8,500–$10,000"
+        "label": "Timeline",
+        "value": "12 months"
       },
       {
-        "label": "Guest Example",
-        "value": "30–50 guests"
+        "label": "Savings Example",
+        "value": "$700/mo = $8,400"
       },
       {
-        "label": "Note",
-        "value": "Prices Vary by City"
+        "label": "Book First",
+        "value": "Venue + catering"
+      },
+      {
+        "label": "DIY Deadline",
+        "value": "1 week before"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -152,99 +204,130 @@
     "image": "/images/budget-wedding-planning-checklist-12-month-timeline.webp",
     "imageAlt": "Editorial guide cover for Budget Wedding Planning Checklist (12-Month Timeline)",
     "excerpt": "Month-by-month checklist prioritizing guest count, venue, food, and low-stress DIY projects.",
-    "intro": "Month-by-month checklist prioritizing guest count, venue, food, and low-stress DIY projects. Below you will find the complete step-by-step plan, practical measurements or estimates, and a printable checklist you can use right away.",
+    "intro": "Twelve months is plenty of time for a budget wedding — if the expensive decisions happen in the right order. This month-by-month timeline puts guest count, venue and food first, decor last, and shows a savings example: $700 a month for 12 months builds an $8,400 fund before the wedding month.",
     "honestyLabel": "Budget example / modelled plan only — not a real wedding. US average estimates; prices vary widely by city, season, and vendor.",
     "sections": [
       {
-        "heading": "Where the Biggest Savings Come From",
+        "heading": "Months 12–10: Numbers Before Venues",
         "paragraphs": [
-          "Month-by-month checklist prioritizing guest count, venue, food, and low-stress DIY projects. Guest count is the single largest lever in any wedding budget because every extra table adds catering, chairs, linens, and centerpieces.",
-          "Choosing a daytime brunch, Friday evening, or public park pavilion can free up thousands without sacrificing warmth."
+          "Start with two numbers: the total you can spend without debt, and the maximum guest count. Those two numbers decide everything else, because venue size and catering scale with guests. If you save $700 a month for 12 months you reach $8,400; $850 a month reaches $10,200. Work backwards from a monthly amount you can actually sustain.",
+          "Tour venues with your guest cap already set. A hall that fits 60 comfortably is cheaper to rent, heat, decorate and fill than a ballroom built for 200. Ask every venue what is included — tables, chairs, kitchen access, setup hours — because inclusions are where quotes stop being comparable."
         ],
         "bullets": [
-          "Order printable stationery locally instead of custom foil printing.",
-          "Delegate one trusted friend as day-of timeline keeper."
+          "Set total budget and guest cap in the same conversation",
+          "Open a separate wedding savings account",
+          "Ask venues: what exactly is included in the rental fee?"
         ]
       },
       {
-        "heading": "Realistic DIY Rules",
+        "heading": "Months 10–8: Lock the Big Two",
         "paragraphs": [
-          "Pick at most 2 DIY projects (for example, bud-vase centerpieces and welcome signage) and finish them at least 1 week before the wedding."
+          "Venue and catering together usually take 55–60% of a small wedding budget, so book them before anything decorative. Get quotes in writing with tax, service charges, delivery and rental fees itemised. A $45-per-person catering quote can become $58 after fees; you need the second number to plan.",
+          "This is also the moment to choose the date strategy: Friday evenings, Sundays and off-season months often price lower than peak Saturdays. In modelled examples on this site, that single choice is worth hundreds to thousands of dollars."
+        ],
+        "bullets": [
+          "Compare catering quotes on the after-fees per-person price",
+          "Ask about Friday/Sunday and off-season pricing",
+          "Confirm outside-food and open-flame rules before signing"
+        ]
+      },
+      {
+        "heading": "Months 8–3: People, Photos and Attire",
+        "paragraphs": [
+          "Book photography next, and consider shorter coverage: 4–6 hours covering ceremony, portraits and the first reception hour costs far less than a full day. Attire shopping in this window leaves time for alterations, which budget for separately — tailoring is the line couples forget.",
+          "From six months out, plan decor with a priced shopping list before buying anything. Choose at most two DIY projects. Every other detail should be buy, borrow or skip."
+        ],
+        "bullets": [
+          "Budget alterations as their own line, not an afterthought",
+          "Price the full decor list before the first purchase",
+          "Maximum two DIY projects, with a finish date one week early"
+        ]
+      },
+      {
+        "heading": "The Final Month: Confirm, Don't Create",
+        "paragraphs": [
+          "The last month is for confirmations, not new projects. Reconfirm arrival times, final guest count, payment balances and who receives deliveries. Build the seating chart once RSVPs close, print signage, and pack an emergency kit with safety pins, a stain pen, bandages and a power bank.",
+          "Name one timeline keeper who is not in the wedding party. Their job is vendor arrivals and the run sheet, so the couple never has to project-manage their own wedding day."
+        ],
+        "bullets": [
+          "RSVP deadline 3–4 weeks before the wedding",
+          "Confirm every vendor in writing in the final two weeks",
+          "Pack the emergency kit and day-of payments in one bag"
+        ]
+      },
+      {
+        "heading": "If You Have Less Than 12 Months",
+        "paragraphs": [
+          "A six-month version works by compressing, not skipping: budget and guest cap in week one, venue and catering in month one, everything else in parallel. Savings math changes too — $1,400 a month for six months reaches the same $8,400 example fund, which may mean a smaller guest list instead.",
+          "Short timelines favour venues with inclusions (tables, chairs, in-house catering) because there are fewer vendors to coordinate."
+        ],
+        "bullets": [
+          "Compress decisions, never skip written quotes",
+          "Prefer all-inclusive venues on short timelines",
+          "Scale the guest list to the savings rate you can sustain"
         ]
       }
     ],
     "checklist": [
-      "Set your firm total budget and maximum guest count first",
-      "Book venue and catering (usually 55–60% of total) before decor",
-      "Confirm venue rules on outside food, open flames, and teardown time",
-      "Keep a 5–10% contingency line for taxes, tips, and last-minute rentals"
+      "Months 12–10: set total budget, guest cap, and open a separate savings account",
+      "Months 10–8: book venue and catering with written quotes",
+      "Months 8–6: photographer, attire, and wedding-party asks",
+      "Months 6–3: decor plan, signage, favours — maximum two DIY projects",
+      "Final month: confirm vendors, seating chart, emergency kit, timeline keeper"
     ],
     "table": {
-      "caption": "Modelled $8,500 Budget Wedding Breakdown (50 Guests Example)",
+      "caption": "12-Month Budget Wedding Timeline With Money Checkpoints",
       "headers": [
-        "Category",
-        "Modelled Amount",
-        "% of Total",
-        "Notes"
+        "When",
+        "Decisions",
+        "Money Checkpoint"
       ],
       "rows": [
         [
-          "Venue & Rentals",
-          "$2,200",
-          "25.9%",
-          "Community hall, park pavilion, or off-peak Friday"
+          "12–10 months out",
+          "Total budget, guest cap, venue shortlist",
+          "Open savings account; start $700/month example"
         ],
         [
-          "Food & Non-Alcoholic Drinks",
-          "$2,800",
-          "32.9%",
-          "Drop-off buffet catering (~$56/guest)"
+          "10–8 months out",
+          "Book venue + catering",
+          "Deposits due; modelled 55–60% of total locked"
         ],
         [
-          "Photography (4–6 hrs)",
-          "$1,400",
-          "16.5%",
-          "Ceremony + portraits + key reception moments"
+          "8–6 months out",
+          "Photographer, attire, officiant",
+          "Compare 3 written quotes per vendor"
         ],
         [
-          "Attire & Alterations",
-          "$750",
-          "8.8%",
-          "Sample sale or off-the-rack + tailoring"
+          "6–3 months out",
+          "Decor, signage, favours, cake",
+          "DIY shopping list priced before buying"
         ],
         [
-          "Decor, Florals & Candles",
-          "$650",
-          "7.6%",
-          "Bud vases, greenery, and printable signage"
+          "3–1 months out",
+          "Invitations, seating draft, final fittings",
+          "RSVP deadline set 3–4 weeks before"
         ],
         [
-          "Music, License & Contingency",
-          "$700",
-          "8.2%",
-          "Curated playlist + PA rental + buffer"
-        ],
-        [
-          "TOTAL",
-          "$8,500",
-          "100%",
-          "All categories verified to sum to $8,500"
+          "Final month",
+          "Confirm all vendors, emergency kit, timeline",
+          "Contingency line still intact (5–10%)"
         ]
       ],
-      "footnote": "Modelled planning example. Always request written quotes from local vendors before locking a budget."
+      "footnote": "Timeline and savings figures are planning examples. Your deposits and due dates come from your vendor contracts."
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Budget Wedding Planning Checklist (12-Month Timeline)?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "How much should we save each month for a budget wedding?",
+        "a": "Divide your target by the months left. Example: an $8,400 target over 12 months is $700 a month; over 6 months it is $1,400 a month. If the monthly number is unrealistic, cut guests before cutting quality."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "What should we book first?",
+        "a": "Venue and catering, after setting the total budget and guest cap. Together they are typically 55–60% of a small budget, so their quotes decide what is left for everything else."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "When should DIY projects be finished?",
+        "a": "At least one week before the wedding, and pick at most two. The final week is for confirmations, seating and rest."
       }
     ],
     "relatedSlugs": [
@@ -263,15 +346,19 @@
     "keyFacts": [
       {
         "label": "Modelled Total",
-        "value": "$8,500–$10,000"
+        "value": "$10,000 example"
       },
       {
         "label": "Guest Example",
-        "value": "30–50 guests"
+        "value": "50 guests"
       },
       {
-        "label": "Note",
-        "value": "Prices Vary by City"
+        "label": "Venue + Food",
+        "value": "$5,600 (56%)"
+      },
+      {
+        "label": "Contingency",
+        "value": "Inside $1,400 line"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -279,35 +366,79 @@
     "image": "/images/how-to-plan-a-10-000-wedding-itemized-modelled-budget.webp",
     "imageAlt": "Editorial guide cover for How to Plan a $10,000 Wedding (Itemized Modelled Budget)",
     "excerpt": "Line-by-line $10,000 example budget for 50 guests—every category adds up to $10,000.",
-    "intro": "Line-by-line $10,000 example budget for 50 guests—every category adds up to $10,000. Below you will find the complete step-by-step plan, practical measurements or estimates, and a printable checklist you can use right away.",
+    "intro": "A $10,000 wedding is a guest-count decision wearing a budget costume. This itemized modelled example for 50 guests shows every line, the percentage it takes, and the order to book in — so you can swap in your own written quotes and watch the total move.",
     "honestyLabel": "Budget example / modelled plan only — not a real wedding. US average estimates; prices vary widely by city, season, and vendor.",
     "sections": [
       {
-        "heading": "Where the Biggest Savings Come From",
+        "heading": "Start With the Guest Math",
         "paragraphs": [
-          "Line-by-line $10,000 example budget for 50 guests—every category adds up to $10,000. Guest count is the single largest lever in any wedding budget because every extra table adds catering, chairs, linens, and centerpieces.",
-          "Choosing a daytime brunch, Friday evening, or public park pavilion can free up thousands without sacrificing warmth."
+          "At the modelled $64 per guest for food, the difference between 50 and 80 guests is $1,920 in catering alone — before extra tables, chairs, linens, centrepieces and favours. That is why this plan caps the list at 50 and treats every addition as a budget decision, not just a social one.",
+          "Write the guest list in tiers: must-invite, would-love, and if-space. Fund the first tier fully, then add from the second only if venue and catering quotes come in under the modelled lines."
         ],
         "bullets": [
-          "Order printable stationery locally instead of custom foil printing.",
-          "Delegate one trusted friend as day-of timeline keeper."
+          "Price each guest: food + seating + favour + cake serving",
+          "Tier the list before sending save-the-dates",
+          "Plus-ones only for partners you have met, as a starting rule"
         ]
       },
       {
-        "heading": "Realistic DIY Rules",
+        "heading": "Venue and Food: The $5,600 Core",
         "paragraphs": [
-          "Pick at most 2 DIY projects (for example, bud-vase centerpieces and welcome signage) and finish them at least 1 week before the wedding."
+          "Venue ($2,400) plus food ($3,200) is 56% of this budget. The modelled venue is a community hall, park pavilion or off-peak booking with tables and chairs included. If your venue quote is higher, the honest fixes are a different day, a different venue type, or fewer guests — not cheaper napkins.",
+          "For catering, drop-off buffet and restaurant drop-off trays usually beat full-service plated dinners at this budget. Ask what the per-person price becomes after tax, service charge, delivery and rentals, and whether you may supply your own non-alcoholic drinks and cake."
+        ],
+        "bullets": [
+          "Ask: what is included — tables, chairs, kitchen, setup hours?",
+          "Ask caterers for the after-fees per-person price",
+          "Confirm cake-cutting and outside-drink rules in writing"
+        ]
+      },
+      {
+        "heading": "Photography, Attire and the Lines People Forget",
+        "paragraphs": [
+          "Photography at $1,500 assumes 5–6 hours, not a full day. Attire at $800 covers both partners with off-the-rack or sample-sale outfits plus alterations — and alterations must be their own line, because tailoring a bargain outfit can cost a third of its price.",
+          "Forgotten lines at this budget: marriage license, vendor meals, delivery fees, tips, postage, and a contingency buffer. They live inside the $1,400 music, cake, license and contingency line here; list yours explicitly so they cannot ambush the total."
+        ],
+        "bullets": [
+          "Book shorter photography coverage, not a cheaper beginner",
+          "Budget alterations separately from the outfit price",
+          "List license, tips, postage and delivery fees by name"
+        ]
+      },
+      {
+        "heading": "Decor for $700 Without Looking Cheap",
+        "paragraphs": [
+          "The $700 decor line works by repetition: bud vases, grocery-store flowers, candles and printable signage in one palette. A modelled split is $200 glass and holders (secondhand), $260 flowers and greenery, $140 candles, and $100 signage and printing — $700 in total.",
+          "Mock up one table, photograph it in evening light, then buy quantities. That single test prevents the classic overspend of buying for twelve tables before seeing one."
+        ],
+        "bullets": [
+          "One palette, repeated — not twelve different ideas",
+          "Test one table before bulk buying",
+          "Resell glassware and holders after the wedding"
+        ]
+      },
+      {
+        "heading": "Booking Order and Mistakes to Avoid",
+        "paragraphs": [
+          "Book in this order: venue, catering, photography, attire, then decor. Each signed quote updates the remaining budget; decor is bought last with whatever is genuinely left, which is the opposite of how most couples overspend.",
+          "Avoid signing anything without the full after-fees price, avoid DIY projects beyond two, and avoid spending the contingency before the final month. Those three rules protect this budget more than any coupon."
+        ],
+        "bullets": [
+          "Update the spreadsheet after every signed quote",
+          "Maximum two DIY projects, done a week early",
+          "Contingency stays untouched until the final month"
         ]
       }
     ],
     "checklist": [
-      "Set your firm total budget and maximum guest count first",
-      "Book venue and catering (usually 55–60% of total) before decor",
-      "Confirm venue rules on outside food, open flames, and teardown time",
-      "Keep a 5–10% contingency line for taxes, tips, and last-minute rentals"
+      "Cap guests at 50; every extra guest adds food, seating and favours",
+      "Book venue + catering first (modelled $5,600 combined)",
+      "Get three written quotes per vendor, fees included",
+      "Choose at most two DIY projects",
+      "Protect a 5–10% contingency until the final month"
     ],
     "table": {
-      "caption": "Modelled $8,500 Budget Wedding Breakdown (50 Guests Example)",
+      "caption": "Modelled $10,000 Wedding Budget Breakdown (50 Guests Example)",
       "headers": [
         "Category",
         "Modelled Amount",
@@ -317,61 +448,61 @@
       "rows": [
         [
           "Venue & Rentals",
-          "$2,200",
-          "25.9%",
-          "Community hall, park pavilion, or off-peak Friday"
+          "$2,400",
+          "24%",
+          "Hall/pavilion or off-peak day, tables + chairs included"
         ],
         [
           "Food & Non-Alcoholic Drinks",
-          "$2,800",
-          "32.9%",
-          "Drop-off buffet catering (~$56/guest)"
+          "$3,200",
+          "32%",
+          "Drop-off buffet at ~$64/guest x 50"
         ],
         [
-          "Photography (4–6 hrs)",
-          "$1,400",
-          "16.5%",
-          "Ceremony + portraits + key reception moments"
+          "Photography (5-6 hrs)",
+          "$1,500",
+          "15%",
+          "Ceremony, portraits, first reception hour"
         ],
         [
           "Attire & Alterations",
-          "$750",
-          "8.8%",
-          "Sample sale or off-the-rack + tailoring"
+          "$800",
+          "8%",
+          "Off-the-rack/sample + tailoring for both partners"
         ],
         [
           "Decor, Florals & Candles",
-          "$650",
-          "7.6%",
-          "Bud vases, greenery, and printable signage"
+          "$700",
+          "7%",
+          "Bud vases, grocery flowers, printable signage"
         ],
         [
-          "Music, License & Contingency",
-          "$700",
-          "8.2%",
-          "Curated playlist + PA rental + buffer"
+          "Music, Cake, License & Contingency",
+          "$1,400",
+          "14%",
+          "Playlist + PA, small cake, license, buffer"
         ],
         [
           "TOTAL",
-          "$8,500",
+          "$10,000",
           "100%",
-          "All categories verified to sum to $8,500"
+          "Lines above sum to $10,000"
         ]
       ],
-      "footnote": "Modelled planning example. Always request written quotes from local vendors before locking a budget."
+      "footnote": "Modelled planning example only — not a real wedding. Replace each line with written local quotes; prices vary widely by city and season."
     },
     "faqs": [
       {
-        "q": "How long does it take to complete How to Plan a $10,000 Wedding (Itemized Modelled Budget)?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "Is a $10,000 wedding realistic?",
+        "a": "As a modelled example for 50 guests with a hall or pavilion venue and drop-off catering, yes in many areas. In high-cost cities, keep the percentages and expect higher dollars, or cut the guest list."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "What is the fastest way to get under $10,000?",
+        "a": "Cut guests. At the modelled $64 per guest for food alone, removing 10 guests saves about $640, plus seating, favours and cake servings."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "Does this budget include alcohol?",
+        "a": "No — it models food and non-alcoholic drinks. Adding alcohol means a new line for drinks, ice, glassware and possibly a licensed bartender; fund it by trimming elsewhere, not from contingency."
       }
     ],
     "relatedSlugs": [
@@ -389,16 +520,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Modelled Total",
-        "value": "$8,500–$10,000"
+        "label": "Modelled Cost",
+        "value": "$14 per table"
       },
       {
-        "label": "Guest Example",
-        "value": "30–50 guests"
+        "label": "8 Tables",
+        "value": "$112 modelled"
       },
       {
-        "label": "Note",
-        "value": "Prices Vary by City"
+        "label": "Style",
+        "value": "Bud vase + candles"
+      },
+      {
+        "label": "Buy",
+        "value": "Secondhand glass"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -406,99 +541,113 @@
     "image": "/images/affordable-wedding-centerpieces-under-15-per-table.webp",
     "imageAlt": "Editorial guide cover for Affordable Wedding Centerpieces Under $15 per Table",
     "excerpt": "Thrifted bud vases, pillar candles, and grocery-store baby's breath or greenery.",
-    "intro": "Thrifted bud vases, pillar candles, and grocery-store baby's breath or greenery. Below you will find the complete step-by-step plan, practical measurements or estimates, and a printable checklist you can use right away.",
+    "intro": "A centrepiece does not need to be tall to look finished. This guide builds a complete table look for a modelled $14 per table — bud vase, candles, grocery flowers and ribbon — then scales it honestly for 6, 8 and 10 tables.",
     "honestyLabel": "Budget example / modelled plan only — not a real wedding. US average estimates; prices vary widely by city, season, and vendor.",
     "sections": [
       {
-        "heading": "Where the Biggest Savings Come From",
+        "heading": "The $14 Table, Item by Item",
         "paragraphs": [
-          "Thrifted bud vases, pillar candles, and grocery-store baby's breath or greenery. Guest count is the single largest lever in any wedding budget because every extra table adds catering, chairs, linens, and centerpieces.",
-          "Choosing a daytime brunch, Friday evening, or public park pavilion can free up thousands without sacrificing warmth."
+          "The modelled table is three small bud vases with two or three stems each, two pillar candles, three votives, and a ribbon or cheesecloth runner. At example prices — $3 glass, $4.50 candles and holders, $5 flowers and greenery, $1.50 ribbon — the total is $14.00 per table. For 8 tables (64 guests at 8 per table) that is $112; for 10 tables, $140.",
+          "Low arrangements are a feature, not a compromise: guests can see each other, photos stay clean, and you need far fewer stems than a tall arrangement."
         ],
         "bullets": [
-          "Order printable stationery locally instead of custom foil printing.",
-          "Delegate one trusted friend as day-of timeline keeper."
+          "3 bud vases, 2–3 stems each, mixed heights",
+          "Candles do the 'expensive' work in evening light",
+          "Scale: tables x $14 = your modelled decor line"
         ]
       },
       {
-        "heading": "Realistic DIY Rules",
+        "heading": "Where to Buy Without Overspending",
         "paragraphs": [
-          "Pick at most 2 DIY projects (for example, bud-vase centerpieces and welcome signage) and finish them at least 1 week before the wedding."
+          "Glass is the easiest secondhand win: thrift stores, marketplace listings from recent weddings, and dollar-store vases all work once candlelight is involved. Buy more holders than you need only if they are returnable or resellable — a garage of leftover vases is not a saving.",
+          "Grocery-store flowers are the other lever. Buy bunches, not arranged bouquets, and choose sturdy stems: roses, carnations, baby's breath, eucalyptus and seasonal greenery. Order ahead with the floral counter for pickup one to two days before, and ask what arrives freshest that week."
+        ],
+        "bullets": [
+          "Ask the grocery floral counter about bulk bunch pricing",
+          "Buy glass secondhand, sell it on after",
+          "Avoid fragile blooms that wilt in a warm hall"
+        ]
+      },
+      {
+        "heading": "Assembly Timeline That Stays Calm",
+        "paragraphs": [
+          "Wash glass and cut ribbon the week before. Condition flowers the day before: trim stems at an angle, remove leaves below the waterline, and keep buckets in a cool room. Arrange vases the morning of the wedding or the evening before if the venue allows early setup — bud vases take about five minutes per table once stems are prepped.",
+          "Assign two named helpers and give them a photo of the mock-up table. Nobody should be inventing the design on the day."
+        ],
+        "bullets": [
+          "Prep glass + ribbon one week out",
+          "Condition flowers 24 hours ahead",
+          "Two helpers, one mock-up photo, five minutes per table"
+        ]
+      },
+      {
+        "heading": "Flame Rules, Heat and Other Gotchas",
+        "paragraphs": [
+          "Many venues ban open flames or require candles in enclosed holders. Confirm the rule before buying; LED pillar and votive candles in the same glass look nearly identical in photos and remove the risk. Outdoor tables need wind protection for real flames and shade for flowers.",
+          "Also check who clears the tables. If the venue does not, name a person to collect vases and holders at the end of the night so your resale plan survives."
+        ],
+        "bullets": [
+          "Confirm flame rules in the venue contract",
+          "LED candles if flames are banned or it is windy",
+          "Name one person for end-of-night glass collection"
         ]
       }
     ],
     "checklist": [
-      "Set your firm total budget and maximum guest count first",
-      "Book venue and catering (usually 55–60% of total) before decor",
-      "Confirm venue rules on outside food, open flames, and teardown time",
-      "Keep a 5–10% contingency line for taxes, tips, and last-minute rentals"
+      "Count tables from the guest list (8 guests per round table)",
+      "Mock up one table and photograph it in evening light",
+      "Buy vases and holders secondhand; resell after",
+      "Order grocery flowers for pickup 1–2 days before",
+      "Confirm venue open-flame rules before buying candles"
     ],
     "table": {
-      "caption": "Modelled $8,500 Budget Wedding Breakdown (50 Guests Example)",
+      "caption": "Modelled Centrepiece Cost Per Table (Example Prices)",
       "headers": [
-        "Category",
-        "Modelled Amount",
-        "% of Total",
+        "Item",
+        "Modelled Cost",
         "Notes"
       ],
       "rows": [
         [
-          "Venue & Rentals",
-          "$2,200",
-          "25.9%",
-          "Community hall, park pavilion, or off-peak Friday"
+          "Thrifted bud vase (or 3 small bottles)",
+          "$3.00",
+          "Secondhand glass, mixed heights"
         ],
         [
-          "Food & Non-Alcoholic Drinks",
-          "$2,800",
-          "32.9%",
-          "Drop-off buffet catering (~$56/guest)"
+          "Pillar + votive candles with holders",
+          "$4.50",
+          "Or LED versions if flames are banned"
         ],
         [
-          "Photography (4–6 hrs)",
-          "$1,400",
-          "16.5%",
-          "Ceremony + portraits + key reception moments"
+          "Grocery flowers + greenery share",
+          "$5.00",
+          "2–3 stems per vase, baby's breath filler"
         ],
         [
-          "Attire & Alterations",
-          "$750",
-          "8.8%",
-          "Sample sale or off-the-rack + tailoring"
+          "Ribbon / runner share",
+          "$1.50",
+          "Satin ribbon or cheesecloth runner, cut to length"
         ],
         [
-          "Decor, Florals & Candles",
-          "$650",
-          "7.6%",
-          "Bud vases, greenery, and printable signage"
-        ],
-        [
-          "Music, License & Contingency",
-          "$700",
-          "8.2%",
-          "Curated playlist + PA rental + buffer"
-        ],
-        [
-          "TOTAL",
-          "$8,500",
-          "100%",
-          "All categories verified to sum to $8,500"
+          "TOTAL PER TABLE",
+          "$14.00",
+          "8 tables = $112; 10 tables = $140"
         ]
       ],
-      "footnote": "Modelled planning example. Always request written quotes from local vendors before locking a budget."
+      "footnote": "Example prices only. Thrift and grocery prices vary by store and season; price your mock-up before bulk buying."
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Affordable Wedding Centerpieces Under $15 per Table?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "How many centrepieces do I need?",
+        "a": "One set per guest table. At 8 guests per round table, 64 guests need 8 tables, so 8 centrepiece sets — a modelled $112 at $14 per table."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "Can I really do flowers for $5 a table?",
+        "a": "In this modelled example, yes: two or three grocery stems per bud vase plus baby's breath and greenery, bought as bunches. Prices vary by store and season, so price your mock-up first."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "Real candles or LED?",
+        "a": "Check your venue contract first. If open flames are banned, LED pillars and votives in glass holders give the same glow in photos with no rule risk."
       }
     ],
     "relatedSlugs": [
@@ -516,16 +665,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Modelled Total",
-        "value": "$8,500–$10,000"
+        "label": "Modelled Cost",
+        "value": "$60 for the set"
       },
       {
-        "label": "Guest Example",
-        "value": "30–50 guests"
+        "label": "Time",
+        "value": "About 1 hour"
       },
       {
-        "label": "Note",
-        "value": "Prices Vary by City"
+        "label": "Format",
+        "value": "Foam board + easel"
+      },
+      {
+        "label": "Rule",
+        "value": "Alphabetical seating"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -533,99 +686,118 @@
     "image": "/images/diy-wedding-welcome-sign-seating-chart-guide.webp",
     "imageAlt": "Editorial guide cover for DIY Wedding Welcome Sign & Seating Chart Guide",
     "excerpt": "Clean print-shop foam-board and acrylic marker templates you can assemble in 1 hour.",
-    "intro": "Clean print-shop foam-board and acrylic marker templates you can assemble in 1 hour. Below you will find the complete step-by-step plan, practical measurements or estimates, and a printable checklist you can use right away.",
+    "intro": "A welcome sign and seating chart are the two DIY pieces guests actually photograph — and both can be done in about an hour with print-shop foam board. This guide prices a modelled $60 set and shows the layout rules that keep names readable.",
     "honestyLabel": "Budget example / modelled plan only — not a real wedding. US average estimates; prices vary widely by city, season, and vendor.",
     "sections": [
       {
-        "heading": "Where the Biggest Savings Come From",
+        "heading": "Design Rules Guests Can Actually Read",
         "paragraphs": [
-          "Clean print-shop foam-board and acrylic marker templates you can assemble in 1 hour. Guest count is the single largest lever in any wedding budget because every extra table adds catering, chairs, linens, and centerpieces.",
-          "Choosing a daytime brunch, Friday evening, or public park pavilion can free up thousands without sacrificing warmth."
+          "Use one font for headings and one clean font for names, with the couple's names and date largest on the welcome sign. For the seating chart, list guests alphabetically by surname with their table number — guests find themselves in seconds, while table-by-table lists force everyone to read every name.",
+          "Print at a size readable from six feet: a seating chart for 50–80 guests works on a 24x36 inch board; smaller boards suit the welcome sign. Matte finish beats glossy under venue lighting and camera flash."
         ],
         "bullets": [
-          "Order printable stationery locally instead of custom foil printing.",
-          "Delegate one trusted friend as day-of timeline keeper."
+          "Alphabetical by surname, table number beside each name",
+          "Matte finish to avoid glare in photos",
+          "Proof spellings against the RSVP list, twice"
         ]
       },
       {
-        "heading": "Realistic DIY Rules",
+        "heading": "The One-Hour Assembly",
         "paragraphs": [
-          "Pick at most 2 DIY projects (for example, bud-vase centerpieces and welcome signage) and finish them at least 1 week before the wedding."
+          "Order prints five to seven days ahead so a reprint is possible. Mounting foam board, trimming edges and setting the easel take about an hour total. Do a test stand at home: easels tip, boards warp in humidity, and a sign that falls during cocktail hour helps nobody.",
+          "Keep acrylic markers in the emergency kit for the inevitable last-minute guest change — one neat handwritten correction beats reprinting the board."
+        ],
+        "bullets": [
+          "Order 5–7 days ahead for reprint safety",
+          "Test the easel setup at home",
+          "Markers in the emergency kit for name fixes"
+        ]
+      },
+      {
+        "heading": "Placement and Venue Rules",
+        "paragraphs": [
+          "Place the welcome sign where guests naturally pause — entrance or ceremony aisle start — and the seating chart near the reception entrance, not inside the room. Ask the venue about easel placement, tape or hanging rules, and whether signs may stay up all evening.",
+          "If the ceremony and reception share one room, one double-sided board (welcome on one side, seating on the other) saves money and floor space."
+        ],
+        "bullets": [
+          "Welcome sign at the entrance pause point",
+          "Seating chart before the reception doors",
+          "Ask about tape/hanging rules before the day"
+        ]
+      },
+      {
+        "heading": "Mistakes That Cost Money",
+        "paragraphs": [
+          "Printing before RSVPs close is the classic waste: every change risks a reprint. Set the RSVP deadline three to four weeks out and print after it. The second mistake is tiny text to fit a small board — upgrade the board size, not the squinting.",
+          "Finally, match the table numbers to the chart design. Mismatched numbers are the detail guests notice when they are hunting for table 7."
+        ],
+        "bullets": [
+          "Print after the RSVP deadline, not before",
+          "Bigger board beats smaller text",
+          "Table numbers in the same design as the chart"
         ]
       }
     ],
     "checklist": [
-      "Set your firm total budget and maximum guest count first",
-      "Book venue and catering (usually 55–60% of total) before decor",
-      "Confirm venue rules on outside food, open flames, and teardown time",
-      "Keep a 5–10% contingency line for taxes, tips, and last-minute rentals"
+      "Finalise guest list spelling before printing anything",
+      "Order prints 5–7 days ahead; proof every name",
+      "Rent or borrow an easel; confirm venue placement rules",
+      "List seating alphabetically by surname, not by table",
+      "Pack spare markers, tape and a printed backup list"
     ],
     "table": {
-      "caption": "Modelled $8,500 Budget Wedding Breakdown (50 Guests Example)",
+      "caption": "Modelled Welcome Sign + Seating Chart Cost (Example Prices)",
       "headers": [
-        "Category",
-        "Modelled Amount",
-        "% of Total",
+        "Item",
+        "Modelled Cost",
         "Notes"
       ],
       "rows": [
         [
-          "Venue & Rentals",
-          "$2,200",
-          "25.9%",
-          "Community hall, park pavilion, or off-peak Friday"
+          "Print-shop foam-board prints (2)",
+          "$18",
+          "Welcome sign + seating chart, matte finish"
         ],
         [
-          "Food & Non-Alcoholic Drinks",
-          "$2,800",
-          "32.9%",
-          "Drop-off buffet catering (~$56/guest)"
+          "Foam board / backing if printing at home",
+          "$12",
+          "Skip if the print shop mounts it"
         ],
         [
-          "Photography (4–6 hrs)",
-          "$1,400",
-          "16.5%",
-          "Ceremony + portraits + key reception moments"
+          "Easel rental or thrifted easel",
+          "$15",
+          "Borrow free if your venue has one"
         ],
         [
-          "Attire & Alterations",
-          "$750",
-          "8.8%",
-          "Sample sale or off-the-rack + tailoring"
+          "Acrylic markers + tape",
+          "$6",
+          "For last-minute name fixes"
         ],
         [
-          "Decor, Florals & Candles",
-          "$650",
-          "7.6%",
-          "Bud vases, greenery, and printable signage"
-        ],
-        [
-          "Music, License & Contingency",
-          "$700",
-          "8.2%",
-          "Curated playlist + PA rental + buffer"
+          "Table number cards (printable set)",
+          "$9",
+          "Matches the sign design"
         ],
         [
           "TOTAL",
-          "$8,500",
-          "100%",
-          "All categories verified to sum to $8,500"
+          "$60",
+          "Lines above sum to $60"
         ]
       ],
-      "footnote": "Modelled planning example. Always request written quotes from local vendors before locking a budget."
+      "footnote": "Example prices only. Print-shop pricing varies by size and city; get a quote with the exact dimensions."
     },
     "faqs": [
       {
-        "q": "How long does it take to complete DIY Wedding Welcome Sign & Seating Chart Guide?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "How much does a DIY welcome sign and seating chart cost?",
+        "a": "About $60 in this modelled example: $18 prints, $12 board, $15 easel, $6 markers and tape, $9 table numbers. Borrowing an easel brings it to about $45."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "Alphabetical or by table for the seating chart?",
+        "a": "Alphabetical by surname. Guests find their name and table number in seconds instead of scanning every table list."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "When should I print the seating chart?",
+        "a": "After the RSVP deadline, ideally five to seven days before the wedding, so one reprint is still possible if a name changes."
       }
     ],
     "relatedSlugs": [
@@ -644,15 +816,19 @@
     "keyFacts": [
       {
         "label": "Modelled Total",
-        "value": "$8,500–$10,000"
+        "value": "$4,200 example"
       },
       {
-        "label": "Guest Example",
-        "value": "30–50 guests"
+        "label": "Guests",
+        "value": "30"
       },
       {
-        "label": "Note",
-        "value": "Prices Vary by City"
+        "label": "Catering",
+        "value": "$45/guest modelled"
+      },
+      {
+        "label": "Must-Have",
+        "value": "Weather backup"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -660,99 +836,145 @@
     "image": "/images/backyard-micro-wedding-checklist-for-30-guests.webp",
     "imageAlt": "Editorial guide cover for Backyard Micro-Wedding Checklist for 30 Guests",
     "excerpt": "Restroom, parking, weather backup tent, and drop-off catering checklist.",
-    "intro": "Restroom, parking, weather backup tent, and drop-off catering checklist. Below you will find the complete step-by-step plan, practical measurements or estimates, and a printable checklist you can use right away.",
+    "intro": "A backyard wedding saves the venue fee and spends it back on rentals, weather cover and logistics. This modelled $4,200 example for 30 guests shows the real lines — tent, restroom plan, parking and drop-off catering — so the garden party stays charming, not chaotic.",
     "honestyLabel": "Budget example / modelled plan only — not a real wedding. US average estimates; prices vary widely by city, season, and vendor.",
     "sections": [
       {
-        "heading": "Where the Biggest Savings Come From",
+        "heading": "The Honest Math of 'Free' Venue",
         "paragraphs": [
-          "Restroom, parking, weather backup tent, and drop-off catering checklist. Guest count is the single largest lever in any wedding budget because every extra table adds catering, chairs, linens, and centerpieces.",
-          "Choosing a daytime brunch, Friday evening, or public park pavilion can free up thousands without sacrificing warmth."
+          "Skipping a venue fee does not make the wedding free; it moves money into rentals. In this modelled example, tent plus tables, chairs, linens and lighting come to $1,070 — still less than many venue fees, but not zero. Catering at $45 per guest for 30 is $1,350, and the total lands at $4,200 with photography included.",
+          "The savings are real when the guest list stays at 30. Every extra ten guests adds catering, seating and tableware, and may push you into a bigger tent."
         ],
         "bullets": [
-          "Order printable stationery locally instead of custom foil printing.",
-          "Delegate one trusted friend as day-of timeline keeper."
+          "Budget rentals as the 'venue fee' replacement",
+          "30 guests is the sweet spot for one tent, one restroom plan",
+          "Price delivery, setup and pickup — not just item rental"
         ]
       },
       {
-        "heading": "Realistic DIY Rules",
+        "heading": "Weather, Ground and Power",
         "paragraphs": [
-          "Pick at most 2 DIY projects (for example, bud-vase centerpieces and welcome signage) and finish them at least 1 week before the wedding."
+          "Reserve the tent even if the forecast looks kind; cancelling late is cheaper than scrambling. Check the ground for slope and soft spots where chair legs sink, and plan a firm path for guests in heels. String lights and a PA need outdoor-rated extension cords and a circuit that will not trip when the caterer plugs in warmers.",
+          "Heat and bugs are budget lines too: fans or heaters, citronella and bug spray sit inside the $200 contingency in this example."
+        ],
+        "bullets": [
+          "Tent reserved regardless of forecast",
+          "Walk the yard in event shoes before deciding layout",
+          "Separate circuits for lighting, PA and food warmers"
+        ]
+      },
+      {
+        "heading": "Restrooms, Parking and Neighbours",
+        "paragraphs": [
+          "One house bathroom for 30 guests means queues; decide early whether house access is enough or a rented restroom unit joins the budget. Parking needs a plan that does not block neighbours' driveways — a nearby lot, street-parking map on the wedding website, or a shuttle for a short hop.",
+          "Tell neighbours the date, end time and a contact number. Check local noise ordinances and end amplified music by the required hour; a friendly heads-up prevents the one complaint that ends the party."
+        ],
+        "bullets": [
+          "Restroom plan decided before invitations",
+          "Parking map shared with guests in advance",
+          "Neighbours notified; music end time respects local rules"
+        ]
+      },
+      {
+        "heading": "Food Service Without a Kitchen",
+        "paragraphs": [
+          "Drop-off catering works when someone owns the timeline: delivery window, chafing fuel, ice, serving utensils and leftover containers. Assign that person by name; it should not be the couple or a parent who is also hosting.",
+          "Keep cold food cold and hot food hot with rented chafers and ice trays, and plan drinks maths honestly: roughly one drink per guest per hour, plus water always visible."
+        ],
+        "bullets": [
+          "One named food-and-deliveries coordinator",
+          "Chafers, ice and serving utensils on the rental list",
+          "Water station visible from the first minute"
+        ]
+      },
+      {
+        "heading": "Day-Of Timeline for 30 Guests",
+        "paragraphs": [
+          "A calm modelled flow: rentals delivered late morning, ceremony in the softest light, group photos while guests get drinks, buffet within the hour, toasts before cake, music ends by the noise deadline. With 30 guests, transitions take minutes, not half-hours — the day can start later and feel unhurried.",
+          "End with a clear teardown plan: who stacks chairs, who takes leftovers, and when rentals are collected. Write it down; tired people at 11 p.m. do not improvise well."
+        ],
+        "bullets": [
+          "Ceremony in soft light, buffet within the hour",
+          "Teardown roles written down in advance",
+          "Rental pickup window confirmed with the company"
         ]
       }
     ],
     "checklist": [
-      "Set your firm total budget and maximum guest count first",
-      "Book venue and catering (usually 55–60% of total) before decor",
-      "Confirm venue rules on outside food, open flames, and teardown time",
-      "Keep a 5–10% contingency line for taxes, tips, and last-minute rentals"
+      "Check local noise rules, permits and neighbour parking",
+      "Reserve tent, tables, chairs and lighting with delivery times",
+      "Plan restrooms: house access or a rented unit",
+      "Order drop-off catering at a modelled $45 per guest",
+      "Name one coordinator for deliveries and timeline"
     ],
     "table": {
-      "caption": "Modelled $8,500 Budget Wedding Breakdown (50 Guests Example)",
+      "caption": "Modelled Backyard Micro-Wedding Budget (30 Guests Example)",
       "headers": [
         "Category",
         "Modelled Amount",
-        "% of Total",
         "Notes"
       ],
       "rows": [
         [
-          "Venue & Rentals",
-          "$2,200",
-          "25.9%",
-          "Community hall, park pavilion, or off-peak Friday"
+          "Tent / weather cover",
+          "$450",
+          "10x20 ft class rental, sidewalls extra"
         ],
         [
-          "Food & Non-Alcoholic Drinks",
-          "$2,800",
-          "32.9%",
-          "Drop-off buffet catering (~$56/guest)"
+          "Tables, chairs, linens, lighting",
+          "$620",
+          "Delivery + pickup included in example"
         ],
         [
-          "Photography (4–6 hrs)",
-          "$1,400",
-          "16.5%",
-          "Ceremony + portraits + key reception moments"
+          "Drop-off catering",
+          "$1,350",
+          "$45/guest x 30, buffet trays"
         ],
         [
-          "Attire & Alterations",
-          "$750",
-          "8.8%",
-          "Sample sale or off-the-rack + tailoring"
+          "Drinks, ice, cake",
+          "$280",
+          "Non-alcoholic modelled; small cake"
         ],
         [
-          "Decor, Florals & Candles",
-          "$650",
-          "7.6%",
-          "Bud vases, greenery, and printable signage"
+          "Photography (3-4 hrs)",
+          "$900",
+          "Ceremony + portraits + first hour"
         ],
         [
-          "Music, License & Contingency",
-          "$700",
-          "8.2%",
-          "Curated playlist + PA rental + buffer"
+          "Decor + flowers",
+          "$220",
+          "Bud vases, grocery flowers, string lights share"
+        ],
+        [
+          "Restroom / extra rentals",
+          "$180",
+          "Portable restroom share or extra seating/heaters"
+        ],
+        [
+          "Contingency",
+          "$200",
+          "Extra ice, extension cords, bug spray, heaters"
         ],
         [
           "TOTAL",
-          "$8,500",
-          "100%",
-          "All categories verified to sum to $8,500"
+          "$4,200",
+          "Lines above sum to $4,200"
         ]
       ],
-      "footnote": "Modelled planning example. Always request written quotes from local vendors before locking a budget."
+      "footnote": "Modelled planning example only — not a real wedding. Rental and catering prices vary by city; get written quotes including delivery."
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Backyard Micro-Wedding Checklist for 30 Guests?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "How much does a 30-guest backyard wedding cost in this example?",
+        "a": "$4,200 modelled, including tent, rentals, drop-off catering at $45 per guest, photography and contingency. Your rental and catering quotes will move the total most."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "Do we need a tent if the forecast is sunny?",
+        "a": "Reserve one anyway. Weather changes, and shade matters for guests and food even on a sunny day. Late cancellation is usually cheaper than a last-minute rental."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "What do couples forget in backyard weddings?",
+        "a": "Restrooms, parking, power circuits, ice, and a teardown plan. None are glamorous; all decide whether guests remember charm or chaos."
       }
     ],
     "relatedSlugs": [
@@ -771,15 +993,19 @@
     "keyFacts": [
       {
         "label": "Modelled Total",
-        "value": "$8,500–$10,000"
+        "value": "$180 example"
       },
       {
-        "label": "Guest Example",
-        "value": "30–50 guests"
+        "label": "Covers",
+        "value": "Bouquets + bud vases"
       },
       {
-        "label": "Note",
-        "value": "Prices Vary by City"
+        "label": "Prep",
+        "value": "24 hours ahead"
+      },
+      {
+        "label": "Buy",
+        "value": "Bunches, not arrangements"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -787,99 +1013,113 @@
     "image": "/images/cheap-wedding-flowers-using-grocery-store-bouquets.webp",
     "imageAlt": "Editorial guide cover for Cheap Wedding Flowers Using Grocery Store Bouquets",
     "excerpt": "How to prep, hydrate, and arrange supermarket roses and eucalyptus 24 hours ahead.",
-    "intro": "How to prep, hydrate, and arrange supermarket roses and eucalyptus 24 hours ahead. Below you will find the complete step-by-step plan, practical measurements or estimates, and a printable checklist you can use right away.",
+    "intro": "Grocery-store flowers can carry a whole wedding if you buy bunches, choose sturdy stems and condition them properly. This modelled $180 plan covers bouquets and bud-vase centrepieces, with a 24-hour prep timeline that keeps blooms fresh.",
     "honestyLabel": "Budget example / modelled plan only — not a real wedding. US average estimates; prices vary widely by city, season, and vendor.",
     "sections": [
       {
-        "heading": "Where the Biggest Savings Come From",
+        "heading": "What $180 Buys in This Model",
         "paragraphs": [
-          "How to prep, hydrate, and arrange supermarket roses and eucalyptus 24 hours ahead. Guest count is the single largest lever in any wedding budget because every extra table adds catering, chairs, linens, and centerpieces.",
-          "Choosing a daytime brunch, Friday evening, or public park pavilion can free up thousands without sacrificing warmth."
+          "The modelled plan spends $72 on six bunches for bouquets, $72 on eight bunches for bud-vase centrepieces, $24 on greenery and $12 on ribbon, tape and pins — $180 total. That covers a small wedding party and eight tables, assuming two to three stems per vase and baby's breath as filler.",
+          "The saving comes from buying bunches and doing the arranging yourself. You are trading a florist's labour and markup for about two hours of calm, scheduled work the day before."
         ],
         "bullets": [
-          "Order printable stationery locally instead of custom foil printing.",
-          "Delegate one trusted friend as day-of timeline keeper."
+          "Bunches, not pre-made arrangements",
+          "Bud vases need 2–3 stems, not full arrangements",
+          "Greenery is the cheapest 'fullness' you can buy"
         ]
       },
       {
-        "heading": "Realistic DIY Rules",
+        "heading": "Choosing Stems That Survive",
         "paragraphs": [
-          "Pick at most 2 DIY projects (for example, bud-vase centerpieces and welcome signage) and finish them at least 1 week before the wedding."
+          "Pick sturdy, long-lasting stems: roses, carnations, chrysanthemums, baby's breath, eucalyptus and ruscus. Avoid fragile blooms that bruise or wilt in a warm hall, and be honest about colour: grocery selection follows the season, so choose a palette (ivory and blush, white and green) rather than one exact flower.",
+          "Talk to the floral counter two to three weeks ahead. Ask what arrives freshest on your pickup day, whether bunches can be ordered in quantity, and what the store's substitution policy is."
+        ],
+        "bullets": [
+          "Palette over exact flower variety",
+          "Sturdy stems only: roses, carnations, mums, baby's breath",
+          "Ask the floral counter what is freshest that week"
+        ]
+      },
+      {
+        "heading": "The 24-Hour Conditioning Timeline",
+        "paragraphs": [
+          "Pick up flowers one to two days before. At home, fill clean buckets with cool water, strip leaves that would sit below the waterline, cut stems at an angle, and let everything drink for several hours in a cool room away from fruit (ethylene gas ages blooms) and direct sun.",
+          "Arrange bouquets the evening before or morning of, wrap stems with ribbon over floral tape, and keep finished pieces in shallow water until photos. Bud vases can be filled and placed in under five minutes per table once stems are prepped."
+        ],
+        "bullets": [
+          "Angled cuts, leaves stripped below waterline",
+          "Cool room, away from fruit and sun",
+          "Bouquets wrapped after arranging, kept in shallow water"
+        ]
+      },
+      {
+        "heading": "Mistakes and Backup Plans",
+        "paragraphs": [
+          "Buying on the wedding morning is the biggest risk: selection is picked over and there is no recovery time. The second mistake is buying exactly enough — one spare bunch covers breakage, a dropped bouquet or a sparse table for about $9–12 in this model.",
+          "If a colour is unavailable on pickup day, stay inside the palette and add more greenery and candlelight. Guests remember the overall glow, not the exact rose variety."
+        ],
+        "bullets": [
+          "Never buy wedding flowers the same morning",
+          "One spare bunch is cheap insurance",
+          "Palette flexibility beats one exact bloom"
         ]
       }
     ],
     "checklist": [
-      "Set your firm total budget and maximum guest count first",
-      "Book venue and catering (usually 55–60% of total) before decor",
-      "Confirm venue rules on outside food, open flames, and teardown time",
-      "Keep a 5–10% contingency line for taxes, tips, and last-minute rentals"
+      "Talk to the grocery floral counter 2–3 weeks ahead",
+      "Order bunches for pickup 1–2 days before the wedding",
+      "Choose sturdy stems: roses, carnations, baby's breath, greenery",
+      "Condition overnight: angled cuts, clean buckets, cool room",
+      "Keep a spare bunch for breakage and last-minute gaps"
     ],
     "table": {
-      "caption": "Modelled $8,500 Budget Wedding Breakdown (50 Guests Example)",
+      "caption": "Modelled Grocery-Store Flower Plan (Example Prices)",
       "headers": [
-        "Category",
-        "Modelled Amount",
-        "% of Total",
+        "Item",
+        "Modelled Cost",
         "Notes"
       ],
       "rows": [
         [
-          "Venue & Rentals",
-          "$2,200",
-          "25.9%",
-          "Community hall, park pavilion, or off-peak Friday"
+          "6 mixed bunches for bouquets",
+          "$72",
+          "$12/bunch example, roses + carnations"
         ],
         [
-          "Food & Non-Alcoholic Drinks",
-          "$2,800",
-          "32.9%",
-          "Drop-off buffet catering (~$56/guest)"
+          "8 bunches for bud-vase centrepieces",
+          "$72",
+          "$9/bunch example, 2–3 stems per vase"
         ],
         [
-          "Photography (4–6 hrs)",
-          "$1,400",
-          "16.5%",
-          "Ceremony + portraits + key reception moments"
+          "Greenery (eucalyptus / ruscus)",
+          "$24",
+          "Filler that makes arrangements look full"
         ],
         [
-          "Attire & Alterations",
-          "$750",
-          "8.8%",
-          "Sample sale or off-the-rack + tailoring"
-        ],
-        [
-          "Decor, Florals & Candles",
-          "$650",
-          "7.6%",
-          "Bud vases, greenery, and printable signage"
-        ],
-        [
-          "Music, License & Contingency",
-          "$700",
-          "8.2%",
-          "Curated playlist + PA rental + buffer"
+          "Ribbon, floral tape, pins",
+          "$12",
+          "Bouquet wrapping and repairs"
         ],
         [
           "TOTAL",
-          "$8,500",
-          "100%",
-          "All categories verified to sum to $8,500"
+          "$180",
+          "Lines above sum to $180"
         ]
       ],
-      "footnote": "Modelled planning example. Always request written quotes from local vendors before locking a budget."
+      "footnote": "Example prices only. Grocery flower pricing and availability vary by store, week and season."
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Cheap Wedding Flowers Using Grocery Store Bouquets?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "How far ahead should I buy grocery wedding flowers?",
+        "a": "Pick up one to two days before, after ordering or checking with the floral counter two to three weeks ahead. Condition them overnight in clean buckets in a cool room."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "What flowers last longest from a grocery store?",
+        "a": "Roses, carnations, chrysanthemums, baby's breath and eucalyptus are sturdy choices. Avoid fragile blooms that wilt quickly in a warm venue."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "How much does this flower plan cost?",
+        "a": "$180 in the modelled example: $72 bouquet bunches, $72 centrepiece bunches, $24 greenery and $12 supplies. Store and season will move your total."
       }
     ],
     "relatedSlugs": [
@@ -897,16 +1137,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Modelled Total",
-        "value": "$8,500–$10,000"
+        "label": "Modelled Cost",
+        "value": "$60 kit"
       },
       {
-        "label": "Guest Example",
-        "value": "30–50 guests"
+        "label": "Carried By",
+        "value": "Named helper"
       },
       {
-        "label": "Note",
-        "value": "Prices Vary by City"
+        "label": "Lives",
+        "value": "Getting-ready room"
+      },
+      {
+        "label": "Pack",
+        "value": "Night before"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -914,99 +1158,133 @@
     "image": "/images/wedding-day-emergency-kit-checklist.webp",
     "imageAlt": "Editorial guide cover for Wedding Day Emergency Kit Checklist",
     "excerpt": "Safety pins, stain pen, blister bandages, scissors, and phone power bank.",
-    "intro": "Safety pins, stain pen, blister bandages, scissors, and phone power bank. Below you will find the complete step-by-step plan, practical measurements or estimates, and a printable checklist you can use right away.",
+    "intro": "The emergency kit is the cheapest insurance on the wedding budget: a modelled $60 bag that fixes stains, blisters, torn hems and dead phones before they become stories. Here is what to pack, who should carry it, and where it should live during the day.",
     "honestyLabel": "Budget example / modelled plan only — not a real wedding. US average estimates; prices vary widely by city, season, and vendor.",
     "sections": [
       {
-        "heading": "Where the Biggest Savings Come From",
+        "heading": "What Goes in the Bag (and Why)",
         "paragraphs": [
-          "Safety pins, stain pen, blister bandages, scissors, and phone power bank. Guest count is the single largest lever in any wedding budget because every extra table adds catering, chairs, linens, and centerpieces.",
-          "Choosing a daytime brunch, Friday evening, or public park pavilion can free up thousands without sacrificing warmth."
+          "The modelled $60 kit groups into four jobs: clothing fixes (stain pen, sewing kit, safety pins), body fixes (bandages, pain relief, mints, tissues), tech fixes (power bank and cable) and decor fixes (tape, scissors, spare ribbon). Every item earns its place by solving a specific, common problem in under two minutes.",
+          "Skip the novelty items sold in pre-made kits. A bag you packed yourself, where the carrier knows every pocket, beats a pretty box nobody can navigate under pressure."
         ],
         "bullets": [
-          "Order printable stationery locally instead of custom foil printing.",
-          "Delegate one trusted friend as day-of timeline keeper."
+          "Four jobs: clothing, body, tech, decor",
+          "Pack it yourself so the carrier knows the layout",
+          "Every item must fix a named problem"
         ]
       },
       {
-        "heading": "Realistic DIY Rules",
+        "heading": "Who Carries It and Where It Lives",
         "paragraphs": [
-          "Pick at most 2 DIY projects (for example, bud-vase centerpieces and welcome signage) and finish them at least 1 week before the wedding."
+          "Name one carrier — a sibling, friend or coordinator — who is not in the wedding party photos all day. The kit lives in the getting-ready room during prep, moves to a known spot at the reception (DJ table, coordinator bag, head-table side), and the carrier tells the couple and wedding party where it is.",
+          "A kit nobody can find is just luggage. Announce its location at the rehearsal or in the morning group message."
+        ],
+        "bullets": [
+          "Carrier named before the day, not during a crisis",
+          "One known location per venue phase",
+          "Announce the location to the wedding party"
+        ]
+      },
+      {
+        "heading": "Packing Timeline and Duplicates",
+        "paragraphs": [
+          "Pack the night before using a checklist, charge the power bank, and put the bag with the outfits or decor boxes so it cannot be left at home. If ceremony and reception are in different places, split duplicates: stain pen and bandages travel with the couple, the rest waits at the reception.",
+          "Add venue-specific items: sunscreen and bug spray outdoors, a warm layer for evening photos, flat shoes for dancing, and printed vendor contacts in case phones die."
+        ],
+        "bullets": [
+          "Packed and charged the night before",
+          "Duplicates split across venues if needed",
+          "Printed vendor contacts as a phone backup"
+        ]
+      },
+      {
+        "heading": "What the Kit Cannot Fix",
+        "paragraphs": [
+          "The kit fixes small problems, not planning gaps: it cannot replace a missing marriage license, an unconfirmed vendor or a seating chart that was never printed. Those belong on the final-week confirmation checklist, with documents and payments in a separate named bag.",
+          "Keep rings, license and vendor payments out of the emergency kit and with one named person. Mixing valuables into a bag that gets passed around is how things vanish."
+        ],
+        "bullets": [
+          "Documents and payments in a separate named bag",
+          "Final-week confirmations prevent big problems",
+          "Kit is for two-minute fixes only"
         ]
       }
     ],
     "checklist": [
-      "Set your firm total budget and maximum guest count first",
-      "Book venue and catering (usually 55–60% of total) before decor",
-      "Confirm venue rules on outside food, open flames, and teardown time",
-      "Keep a 5–10% contingency line for taxes, tips, and last-minute rentals"
+      "Pack the kit the night before, not the morning of",
+      "Name one carrier who knows where it is at all times",
+      "Include stain pen, safety pins, sewing kit and bandages",
+      "Add a charged power bank and charging cable",
+      "Restock mints, tissues and pain relief for the wedding party"
     ],
     "table": {
-      "caption": "Modelled $8,500 Budget Wedding Breakdown (50 Guests Example)",
+      "caption": "Modelled Wedding Day Emergency Kit (Example Prices)",
       "headers": [
-        "Category",
-        "Modelled Amount",
-        "% of Total",
-        "Notes"
+        "Item",
+        "Modelled Cost",
+        "Fixes"
       ],
       "rows": [
         [
-          "Venue & Rentals",
-          "$2,200",
-          "25.9%",
-          "Community hall, park pavilion, or off-peak Friday"
+          "Stain pen + wipes",
+          "$4",
+          "Makeup, food and drink marks"
         ],
         [
-          "Food & Non-Alcoholic Drinks",
-          "$2,800",
-          "32.9%",
-          "Drop-off buffet catering (~$56/guest)"
+          "Mini sewing kit + safety pins",
+          "$8",
+          "Hems, straps, buttons, bustle failures"
         ],
         [
-          "Photography (4–6 hrs)",
-          "$1,400",
-          "16.5%",
-          "Ceremony + portraits + key reception moments"
+          "Blister bandages + regular bandages",
+          "$6",
+          "New-shoe damage"
         ],
         [
-          "Attire & Alterations",
-          "$750",
-          "8.8%",
-          "Sample sale or off-the-rack + tailoring"
+          "Pain relief + antacid",
+          "$5",
+          "Headaches and nerves"
         ],
         [
-          "Decor, Florals & Candles",
-          "$650",
-          "7.6%",
-          "Bud vases, greenery, and printable signage"
+          "Mints + tissues",
+          "$3",
+          "Photos and happy tears"
         ],
         [
-          "Music, License & Contingency",
-          "$700",
-          "8.2%",
-          "Curated playlist + PA rental + buffer"
+          "Power bank + cable",
+          "$18",
+          "Dead phones, vendor calls, photos"
+        ],
+        [
+          "Tape, scissors, spare ribbon",
+          "$7",
+          "Signage, decor and bouquet repairs"
+        ],
+        [
+          "Deodorant, hair pins, lip balm",
+          "$9",
+          "Touch-ups between photos"
         ],
         [
           "TOTAL",
-          "$8,500",
-          "100%",
-          "All categories verified to sum to $8,500"
+          "$60",
+          "Lines above sum to $60"
         ]
       ],
-      "footnote": "Modelled planning example. Always request written quotes from local vendors before locking a budget."
+      "footnote": "Example prices only. Most couples already own half of this list at home."
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Wedding Day Emergency Kit Checklist?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "How much does a wedding emergency kit cost?",
+        "a": "About $60 in this modelled example, and most couples already own half the items. The power bank is the biggest single line at $18."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "Who should carry the emergency kit?",
+        "a": "A named helper who is not in photos all day — a sibling, friend or coordinator. Tell the wedding party where the kit lives at each venue."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "What are the most-used items?",
+        "a": "Stain pen, safety pins, blister bandages, mints, tissues and the power bank solve the majority of small wedding-day problems."
       }
     ],
     "relatedSlugs": [
@@ -1025,15 +1303,19 @@
     "keyFacts": [
       {
         "label": "Modelled Total",
-        "value": "$8,500–$10,000"
+        "value": "$2,500 example"
       },
       {
-        "label": "Guest Example",
-        "value": "30–50 guests"
+        "label": "Guests",
+        "value": "20 at dinner"
       },
       {
-        "label": "Note",
-        "value": "Prices Vary by City"
+        "label": "Dinner",
+        "value": "$65/guest modelled"
+      },
+      {
+        "label": "Photos",
+        "value": "2 hours"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -1041,99 +1323,135 @@
     "image": "/images/courthouse-wedding-dinner-reception-budget-plan.webp",
     "imageAlt": "Editorial guide cover for Courthouse Wedding & Dinner Reception Budget Plan",
     "excerpt": "Simple $2,500 modelled celebration: license, photographer for 2 hours, and restaurant private room.",
-    "intro": "Simple $2,500 modelled celebration: license, photographer for 2 hours, and restaurant private room. Below you will find the complete step-by-step plan, practical measurements or estimates, and a printable checklist you can use right away.",
+    "intro": "Courthouse ceremony, beautiful dinner, no ballroom bill. This modelled $2,500 plan covers the license, two hours of photography, attire, flowers, cake and a private-room dinner for 20 — with the booking questions that keep restaurant minimums from surprising you.",
     "honestyLabel": "Budget example / modelled plan only — not a real wedding. US average estimates; prices vary widely by city, season, and vendor.",
     "sections": [
       {
-        "heading": "Where the Biggest Savings Come From",
+        "heading": "How the $2,500 Splits",
         "paragraphs": [
-          "Simple $2,500 modelled celebration: license, photographer for 2 hours, and restaurant private room. Guest count is the single largest lever in any wedding budget because every extra table adds catering, chairs, linens, and centerpieces.",
-          "Choosing a daytime brunch, Friday evening, or public park pavilion can free up thousands without sacrificing warmth."
+          "Dinner is the budget: $1,300 of $2,500, modelled at $65 per guest for 20 people on a set menu. Photography is second at $600 for two hours. Everything else — license $75, attire $250, flowers $100, cake $175 — fits because there is no venue rental, DJ, rentals or large decor line.",
+          "Guest count discipline matters even here: each extra dinner guest adds about $65 in this model, and private rooms often have a maximum that protects you from list creep."
         ],
         "bullets": [
-          "Order printable stationery locally instead of custom foil printing.",
-          "Delegate one trusted friend as day-of timeline keeper."
+          "Dinner is 52% of this modelled budget",
+          "Each extra guest ≈ $65 at the modelled menu price",
+          "Room capacity is a built-in guest cap"
         ]
       },
       {
-        "heading": "Realistic DIY Rules",
+        "heading": "Booking the Courthouse Without Surprises",
         "paragraphs": [
-          "Pick at most 2 DIY projects (for example, bud-vase centerpieces and welcome signage) and finish them at least 1 week before the wedding."
+          "Rules vary by county: appointment booking windows, ID requirements, witness counts, waiting periods and whether photography is allowed inside. Check your local clerk's office page and call to confirm, because a missing witness or document cannot be fixed with money on the day.",
+          "Ask about ceremony length and guest limits in the room. Some courthouses allow only the couple plus witnesses, which changes where family gathers before dinner."
+        ],
+        "bullets": [
+          "Confirm ID, witnesses and waiting period with the clerk",
+          "Ask about photo rules and room guest limits",
+          "Book the appointment as early as the county allows"
+        ]
+      },
+      {
+        "heading": "Restaurant Private Room Questions",
+        "paragraphs": [
+          "Get the minimum spend, set-menu price, tax and gratuity in writing. Ask about cake-cutting fees, outside-cake rules, corkage if you bring wine, decoration limits, and how long the room is yours. A $65 menu can become $82 after tax and gratuity, so plan with the after-fees number.",
+          "Choose a menu with two or three mains, one vegetarian, and collect choices with RSVPs. Set menus keep service fast and the bill predictable."
+        ],
+        "bullets": [
+          "Minimum spend + tax + gratuity in writing",
+          "Cake-cutting and corkage fees asked upfront",
+          "Set menu with choices collected at RSVP"
+        ]
+      },
+      {
+        "heading": "Photos, Flowers and the Small Details",
+        "paragraphs": [
+          "Two photography hours cover the ceremony, portraits outside the courthouse, and the first part of dinner — the moments that matter at this scale. Agree the shot list and delivery time in advance, and confirm the photographer can work within courthouse rules.",
+          "A single bouquet and boutonniere at a modelled $100, plus a small bakery cake at $175, keep the day feeling like a wedding rather than an appointment. Add a welcome sign or framed photo at the restaurant if the room allows it."
+        ],
+        "bullets": [
+          "Shot list agreed before the day",
+          "Bouquet + boutonniere, not full floral decor",
+          "Small cake, confirmed cutting rules"
+        ]
+      },
+      {
+        "heading": "Timeline for the Day",
+        "paragraphs": [
+          "A calm modelled flow: courthouse ceremony late morning, portraits while guests travel, private-room lunch or early dinner, cake and toasts, done by evening. Nobody needs a 14-hour day for a 20-person celebration, and vendors charge less for shorter windows.",
+          "Plan transport and parking between venues, and tell guests the full schedule in advance so nobody guesses where to be."
+        ],
+        "bullets": [
+          "Short day, lower vendor hours, calmer couple",
+          "Transport and parking planned between venues",
+          "Full schedule shared with guests ahead of time"
         ]
       }
     ],
     "checklist": [
-      "Set your firm total budget and maximum guest count first",
-      "Book venue and catering (usually 55–60% of total) before decor",
-      "Confirm venue rules on outside food, open flames, and teardown time",
-      "Keep a 5–10% contingency line for taxes, tips, and last-minute rentals"
+      "Check courthouse appointment, ID and witness requirements",
+      "Book restaurant private room; confirm minimum spend in writing",
+      "Hire photographer for 2 hours: ceremony + portraits + dinner start",
+      "Order a small cake; confirm restaurant cake-cutting rules",
+      "Plan transport between courthouse and restaurant"
     ],
     "table": {
-      "caption": "Modelled $8,500 Budget Wedding Breakdown (50 Guests Example)",
+      "caption": "Modelled Courthouse + Dinner Wedding Budget (20 Guests Example)",
       "headers": [
         "Category",
         "Modelled Amount",
-        "% of Total",
         "Notes"
       ],
       "rows": [
         [
-          "Venue & Rentals",
-          "$2,200",
-          "25.9%",
-          "Community hall, park pavilion, or off-peak Friday"
+          "Marriage license + ceremony fees",
+          "$75",
+          "Varies by county; check local fee"
         ],
         [
-          "Food & Non-Alcoholic Drinks",
-          "$2,800",
-          "32.9%",
-          "Drop-off buffet catering (~$56/guest)"
+          "Private-room dinner",
+          "$1,300",
+          "$65/guest x 20, modelled set menu"
         ],
         [
-          "Photography (4–6 hrs)",
-          "$1,400",
-          "16.5%",
-          "Ceremony + portraits + key reception moments"
+          "Photography (2 hrs)",
+          "$600",
+          "Courthouse, portraits, dinner opening"
         ],
         [
-          "Attire & Alterations",
-          "$750",
-          "8.8%",
-          "Sample sale or off-the-rack + tailoring"
+          "Attire + alterations",
+          "$250",
+          "Off-the-rack outfits for both partners"
         ],
         [
-          "Decor, Florals & Candles",
-          "$650",
-          "7.6%",
-          "Bud vases, greenery, and printable signage"
+          "Bouquet + boutonniere",
+          "$100",
+          "Grocery or small florist order"
         ],
         [
-          "Music, License & Contingency",
-          "$700",
-          "8.2%",
-          "Curated playlist + PA rental + buffer"
+          "Small cake",
+          "$175",
+          "Bakery cake; confirm cutting fee"
         ],
         [
           "TOTAL",
-          "$8,500",
-          "100%",
-          "All categories verified to sum to $8,500"
+          "$2,500",
+          "Lines above sum to $2,500"
         ]
       ],
-      "footnote": "Modelled planning example. Always request written quotes from local vendors before locking a budget."
+      "footnote": "Modelled planning example only — not a real wedding. License fees, restaurant minimums and tax vary by city."
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Courthouse Wedding & Dinner Reception Budget Plan?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "How much does a courthouse wedding with dinner cost here?",
+        "a": "$2,500 in the modelled example for 20 dinner guests, including license, two hours of photography, attire, flowers and cake. Restaurant minimums and local license fees will move your total."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "How many guests fit this plan?",
+        "a": "20 at dinner in the model. Each extra guest adds about $65 at the modelled set-menu price, before tax and gratuity."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "What should we ask the restaurant?",
+        "a": "Minimum spend, after-tax per-person price, gratuity, cake-cutting and corkage fees, room time limit and decoration rules — all in writing."
       }
     ],
     "relatedSlugs": [
@@ -1151,16 +1469,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Modelled Total",
-        "value": "$8,500–$10,000"
+        "label": "Modelled Cost",
+        "value": "$0.90–$1.40/guest"
       },
       {
-        "label": "Guest Example",
-        "value": "30–50 guests"
+        "label": "50 Guests",
+        "value": "$45–$70 modelled"
       },
       {
-        "label": "Note",
-        "value": "Prices Vary by City"
+        "label": "Best Bet",
+        "value": "Edible favours"
+      },
+      {
+        "label": "Avoid",
+        "value": "Name + date trinkets"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -1168,99 +1490,119 @@
     "image": "/images/diy-wedding-favors-guests-actually-use.webp",
     "imageAlt": "Editorial guide cover for DIY Wedding Favors Guests Actually Use",
     "excerpt": "Custom matchbooks, tea packets, or late-night cookie bags without wasteful trinkets.",
-    "intro": "Custom matchbooks, tea packets, or late-night cookie bags without wasteful trinkets. Below you will find the complete step-by-step plan, practical measurements or estimates, and a printable checklist you can use right away.",
+    "intro": "The best wedding favour is one that gets eaten, drunk or used within a week. This guide prices four modelled options at $0.90–$1.40 per guest, shows the 50-guest totals, and explains the packaging details that make cheap favours look intentional.",
     "honestyLabel": "Budget example / modelled plan only — not a real wedding. US average estimates; prices vary widely by city, season, and vendor.",
     "sections": [
       {
-        "heading": "Where the Biggest Savings Come From",
+        "heading": "The Per-Guest Math",
         "paragraphs": [
-          "Custom matchbooks, tea packets, or late-night cookie bags without wasteful trinkets. Guest count is the single largest lever in any wedding budget because every extra table adds catering, chairs, linens, and centerpieces.",
-          "Choosing a daytime brunch, Friday evening, or public park pavilion can free up thousands without sacrificing warmth."
+          "Favours are a per-guest line, so price them that way: cookie bags at a modelled $1.40, tea at $1.10, matchbooks at $0.90 and seed packets at $1.20. For 50 guests those become $70, $55, $45 and $60. Small per-person differences matter only after multiplication — do the multiplication before falling in love with an option.",
+          "Add $5–10 for tags, ribbon and spare packaging, and make five extra favours. Breakage and surprise plus-ones are normal; running out at the last table is visible."
         ],
         "bullets": [
-          "Order printable stationery locally instead of custom foil printing.",
-          "Delegate one trusted friend as day-of timeline keeper."
+          "Price per guest, then multiply by the real count",
+          "Five spares, always",
+          "Tags and ribbon are a real line, budget them"
         ]
       },
       {
-        "heading": "Realistic DIY Rules",
+        "heading": "Why Edible Wins",
         "paragraphs": [
-          "Pick at most 2 DIY projects (for example, bud-vase centerpieces and welcome signage) and finish them at least 1 week before the wedding."
+          "Guests leave behind favours with the couple's names and date engraved on objects they cannot use. Edible favours — cookies, tea, coffee, honey sticks, mints — get consumed and remembered kindly. Usable favours like matchbooks work when they connect to the day, for example beside candle centrepieces.",
+          "Whatever you choose, label ingredients. A cute tag that lists allergens is both safer and more professional than a mystery cookie."
+        ],
+        "bullets": [
+          "Edible or usable, never name-and-date trinkets",
+          "Ingredient labels for allergy safety",
+          "Match the favour to the day (matchbooks + candles)"
+        ]
+      },
+      {
+        "heading": "Packaging That Looks Intentional",
+        "paragraphs": [
+          "Cheap favours look expensive with consistent packaging: one bag or box style, one tag design matching the signage, one ribbon colour. Assembly-line the work — bags open, favour in, tag tied — with two helpers and music; 50 favours take about an hour.",
+          "Order packaging three to four weeks ahead so a wrong size can be replaced. Test one finished favour and photograph it on a place setting before assembling all fifty."
+        ],
+        "bullets": [
+          "One packaging style, matching the signage",
+          "Assembly line: about an hour for 50",
+          "Test one favour on a place setting first"
+        ]
+      },
+      {
+        "heading": "Placement and Leftovers",
+        "paragraphs": [
+          "Place favours at each seat or in one styled basket by the exit with a small sign. Seat placement guarantees every guest gets one; exit baskets look abundant but need a reminder announcement or half stay behind.",
+          "Plan leftovers: edible favours go home with family or to the after-party, seed packets to a community garden. A favour plan with no leftover plan becomes bin bags at midnight."
+        ],
+        "bullets": [
+          "At each seat = nobody misses out",
+          "Exit basket needs an announcement",
+          "Leftover plan decided in advance"
         ]
       }
     ],
     "checklist": [
-      "Set your firm total budget and maximum guest count first",
-      "Book venue and catering (usually 55–60% of total) before decor",
-      "Confirm venue rules on outside food, open flames, and teardown time",
-      "Keep a 5–10% contingency line for taxes, tips, and last-minute rentals"
+      "Choose edible or usable favours over keepsake trinkets",
+      "Price per guest first, then multiply by final guest count",
+      "Order packaging 3–4 weeks ahead; assemble in one session",
+      "Label ingredients for allergy safety",
+      "Make 5 spares for breakage and extra guests"
     ],
     "table": {
-      "caption": "Modelled $8,500 Budget Wedding Breakdown (50 Guests Example)",
+      "caption": "Modelled Favour Options Per Guest (Example Prices)",
       "headers": [
-        "Category",
-        "Modelled Amount",
-        "% of Total",
-        "Notes"
+        "Favour",
+        "Per Guest",
+        "50 Guests",
+        "Why It Works"
       ],
       "rows": [
         [
-          "Venue & Rentals",
-          "$2,200",
-          "25.9%",
-          "Community hall, park pavilion, or off-peak Friday"
+          "Cookie bags (2 cookies)",
+          "$1.40",
+          "$70",
+          "Eaten on the drive home; bake or bulk-buy"
         ],
         [
-          "Food & Non-Alcoholic Drinks",
-          "$2,800",
-          "32.9%",
-          "Drop-off buffet catering (~$56/guest)"
+          "Tea packets with tag",
+          "$1.10",
+          "$55",
+          "Used within the week; light to transport"
         ],
         [
-          "Photography (4–6 hrs)",
-          "$1,400",
-          "16.5%",
-          "Ceremony + portraits + key reception moments"
+          "Custom matchbooks",
+          "$0.90",
+          "$45",
+          "Useful, tiny, pairs with candle decor"
         ],
         [
-          "Attire & Alterations",
-          "$750",
-          "8.8%",
-          "Sample sale or off-the-rack + tailoring"
+          "Seed packets",
+          "$1.20",
+          "$60",
+          "Planted in spring; check venue rules"
         ],
         [
-          "Decor, Florals & Candles",
-          "$650",
-          "7.6%",
-          "Bud vases, greenery, and printable signage"
-        ],
-        [
-          "Music, License & Contingency",
-          "$700",
-          "8.2%",
-          "Curated playlist + PA rental + buffer"
-        ],
-        [
-          "TOTAL",
-          "$8,500",
-          "100%",
-          "All categories verified to sum to $8,500"
+          "Note",
+          "Options, not a sum",
+          "Pick one",
+          "Add $5–10 for tags and ribbon"
         ]
       ],
-      "footnote": "Modelled planning example. Always request written quotes from local vendors before locking a budget."
+      "footnote": "Example prices only. Bulk food and packaging prices vary; label ingredients for guests with allergies."
     },
     "faqs": [
       {
-        "q": "How long does it take to complete DIY Wedding Favors Guests Actually Use?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "What is the cheapest favour guests actually use?",
+        "a": "Matchbooks at a modelled $0.90 per guest ($45 for 50) or tea packets at $1.10 ($55 for 50). Edible and usable options get taken home; engraved trinkets get left."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "How many favours should we make?",
+        "a": "One per guest plus five spares for breakage and unexpected plus-ones."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "When should we assemble favours?",
+        "a": "Order packaging three to four weeks ahead and assemble in one session about a week before, except fresh baked goods, which should be packed one to two days before."
       }
     ],
     "relatedSlugs": [
@@ -1279,15 +1621,19 @@
     "keyFacts": [
       {
         "label": "Modelled Total",
-        "value": "$8,500–$10,000"
+        "value": "$160 for 10 tables"
       },
       {
-        "label": "Guest Example",
-        "value": "30–50 guests"
+        "label": "Per Table",
+        "value": "$16 modelled"
       },
       {
-        "label": "Note",
-        "value": "Prices Vary by City"
+        "label": "First Check",
+        "value": "Venue flame rules"
+      },
+      {
+        "label": "Safe Swap",
+        "value": "LED candles in glass"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -1295,99 +1641,113 @@
     "image": "/images/candlelit-reception-decor-on-a-small-budget.webp",
     "imageAlt": "Editorial guide cover for Candlelit Reception Decor on a Small Budget",
     "excerpt": "Check venue flame rules first, then mix glass hurricanes and LED taper candles.",
-    "intro": "Check venue flame rules first, then mix glass hurricanes and LED taper candles. Below you will find the complete step-by-step plan, practical measurements or estimates, and a printable checklist you can use right away.",
+    "intro": "Candlelight is the fastest way to make a plain hall look expensive. This modelled plan lights 10 tables for $160 — hurricanes, LED tapers and votives — and covers the venue flame rules you must check before spending a dollar.",
     "honestyLabel": "Budget example / modelled plan only — not a real wedding. US average estimates; prices vary widely by city, season, and vendor.",
     "sections": [
       {
-        "heading": "Where the Biggest Savings Come From",
+        "heading": "Why Candlelight Beats More Decor",
         "paragraphs": [
-          "Check venue flame rules first, then mix glass hurricanes and LED taper candles. Guest count is the single largest lever in any wedding budget because every extra table adds catering, chairs, linens, and centerpieces.",
-          "Choosing a daytime brunch, Friday evening, or public park pavilion can free up thousands without sacrificing warmth."
+          "Dim, warm light flatters everything: plain linens, grocery flowers, thrifted glass and guests themselves. In this modelled plan, $160 lights ten tables — $16 per table — which is less than most floral upgrades and changes the whole room's mood. Spend on quantity of glow, not on statement pieces.",
+          "Layer heights: tall hurricanes or tapers, mid-height pillars, low votives. Three heights per table read as designed; one height reads as a power cut."
         ],
         "bullets": [
-          "Order printable stationery locally instead of custom foil printing.",
-          "Delegate one trusted friend as day-of timeline keeper."
+          "Quantity of glow over statement pieces",
+          "Three candle heights per table",
+          "Dim overheads if the venue allows it"
         ]
       },
       {
-        "heading": "Realistic DIY Rules",
+        "heading": "Flame Rules Decide Everything",
         "paragraphs": [
-          "Pick at most 2 DIY projects (for example, bud-vase centerpieces and welcome signage) and finish them at least 1 week before the wedding."
+          "Many venues ban open flames, require enclosed holders, or restrict candles near exits and drapery. Read the contract and ask directly before buying. LED taper and votive candles inside real glass holders photograph nearly identically and remove fire risk, wax damage and wind problems outdoors.",
+          "If real flames are allowed, enclosed hurricanes and votive cups are still the safer, cleaner choice, and someone must own lighting and extinguishing them."
+        ],
+        "bullets": [
+          "Contract first, shopping second",
+          "LED in glass = same photo, no rule risk",
+          "Name who lights and extinguishes real candles"
+        ]
+      },
+      {
+        "heading": "Buying Glass Without Waste",
+        "paragraphs": [
+          "Hurricanes and votive cups are classic secondhand stock from recent weddings. Buy in one style family, count twice, and plan to resell the lot afterwards — glass holds its resale value better than almost any other decor item.",
+          "Test one full table at home in the evening and photograph it. If it looks sparse in a photo, add votives, not bigger centrepieces; small points of light multiply the effect cheaply."
+        ],
+        "bullets": [
+          "Secondhand glass, resold after",
+          "Mock-up photo before bulk buying",
+          "Add votives before adding flowers"
+        ]
+      },
+      {
+        "heading": "Setup, Safety and Teardown",
+        "paragraphs": [
+          "Give helpers a photo of the finished table and a per-table count: one hurricane, two tapers, three votives in this model. Setup for ten tables takes about twenty minutes with two people when glass is pre-counted into boxes per table.",
+          "Keep candles away from paper signage, ribbon and greenery that can dry out, and collect glass at teardown with a named owner so the resale plan survives the night."
+        ],
+        "bullets": [
+          "Per-table boxes with exact counts",
+          "Keep flames away from paper and dry greenery",
+          "Named owner for end-of-night glass collection"
         ]
       }
     ],
     "checklist": [
-      "Set your firm total budget and maximum guest count first",
-      "Book venue and catering (usually 55–60% of total) before decor",
-      "Confirm venue rules on outside food, open flames, and teardown time",
-      "Keep a 5–10% contingency line for taxes, tips, and last-minute rentals"
+      "Confirm venue open-flame rules in the contract first",
+      "Choose enclosed holders: hurricanes and votive cups",
+      "Buy glass secondhand; resell after the wedding",
+      "Test one table in evening light and photograph it",
+      "Pack lighters, spare batteries and a setup photo for helpers"
     ],
     "table": {
-      "caption": "Modelled $8,500 Budget Wedding Breakdown (50 Guests Example)",
+      "caption": "Modelled Candlelit Decor for 10 Tables (Example Prices)",
       "headers": [
-        "Category",
-        "Modelled Amount",
-        "% of Total",
+        "Item",
+        "Modelled Cost",
         "Notes"
       ],
       "rows": [
         [
-          "Venue & Rentals",
-          "$2,200",
-          "25.9%",
-          "Community hall, park pavilion, or off-peak Friday"
+          "Glass hurricanes x10",
+          "$60",
+          "$6 each example, secondhand or bulk"
         ],
         [
-          "Food & Non-Alcoholic Drinks",
-          "$2,800",
-          "32.9%",
-          "Drop-off buffet catering (~$56/guest)"
+          "LED taper candles x20",
+          "$60",
+          "$3 each example, two per table"
         ],
         [
-          "Photography (4–6 hrs)",
-          "$1,400",
-          "16.5%",
-          "Ceremony + portraits + key reception moments"
+          "Votive cups + LED votives x30",
+          "$30",
+          "$1 each example, three per table"
         ],
         [
-          "Attire & Alterations",
-          "$750",
-          "8.8%",
-          "Sample sale or off-the-rack + tailoring"
-        ],
-        [
-          "Decor, Florals & Candles",
-          "$650",
-          "7.6%",
-          "Bud vases, greenery, and printable signage"
-        ],
-        [
-          "Music, License & Contingency",
-          "$700",
-          "8.2%",
-          "Curated playlist + PA rental + buffer"
+          "Batteries + lighters",
+          "$10",
+          "Spares included"
         ],
         [
           "TOTAL",
-          "$8,500",
-          "100%",
-          "All categories verified to sum to $8,500"
+          "$160",
+          "$16 per table across 10 tables"
         ]
       ],
-      "footnote": "Modelled planning example. Always request written quotes from local vendors before locking a budget."
+      "footnote": "Example prices only. Real candles may cost less; venue flame rules decide which you may use."
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Candlelit Reception Decor on a Small Budget?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "How much does candlelit decor cost for 10 tables?",
+        "a": "$160 in this modelled example — $60 hurricanes, $60 LED tapers, $30 votives and cups, $10 batteries and lighters. That is $16 per table."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "Real candles or LED?",
+        "a": "Your venue contract decides. If open flames are banned or restricted, LED candles inside glass holders give the same glow in photos with no fire risk."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "How many candles per table look right?",
+        "a": "In this model: one hurricane, two tapers and three votives per table — three heights of light. Photograph a mock-up in evening light to judge your room."
       }
     ],
     "relatedSlugs": [
@@ -1405,16 +1765,20 @@
     "readTime": "7 min read",
     "keyFacts": [
       {
-        "label": "Modelled Total",
-        "value": "$8,500–$10,000"
+        "label": "Modelled Saving",
+        "value": "$2,082 (80→50)"
       },
       {
-        "label": "Guest Example",
-        "value": "30–50 guests"
+        "label": "Per Guest",
+        "value": "~$69 all-in modelled"
       },
       {
-        "label": "Note",
-        "value": "Prices Vary by City"
+        "label": "Method",
+        "value": "Written tiers"
+      },
+      {
+        "label": "Deadline",
+        "value": "Before save-the-dates"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -1422,99 +1786,113 @@
     "image": "/images/guest-list-cutting-rules-without-family-drama.webp",
     "imageAlt": "Editorial guide cover for Guest List Cutting Rules Without Family Drama",
     "excerpt": "Fair A-list / B-list tiers and plus-one rules to keep per-plate costs under control.",
-    "intro": "Fair A-list / B-list tiers and plus-one rules to keep per-plate costs under control. Below you will find the complete step-by-step plan, practical measurements or estimates, and a printable checklist you can use right away.",
+    "intro": "Cutting the guest list is the biggest budget lever you have — and the most emotional. These fair, written rules (tiers, plus-ones, work colleagues) plus the modelled savings of going from 80 to 50 guests keep decisions consistent and drama low.",
     "honestyLabel": "Budget example / modelled plan only — not a real wedding. US average estimates; prices vary widely by city, season, and vendor.",
     "sections": [
       {
-        "heading": "Where the Biggest Savings Come From",
+        "heading": "Price a Guest Honestly First",
         "paragraphs": [
-          "Fair A-list / B-list tiers and plus-one rules to keep per-plate costs under control. Guest count is the single largest lever in any wedding budget because every extra table adds catering, chairs, linens, and centerpieces.",
-          "Choosing a daytime brunch, Friday evening, or public park pavilion can free up thousands without sacrificing warmth."
+          "In this modelled example each guest costs about $69 all-in: $56 food, $8 seating and tableware share, $1.40 favour and $4 cake serving. Cutting 30 guests therefore saves $2,082 before centrepieces and stationery. When both partners see that number, list decisions stop being abstract.",
+          "Replace the modelled figures with your quotes: catering per person after fees, rental share per seat, favour and cake per serving. Your number may be higher, which only strengthens the case."
         ],
         "bullets": [
-          "Order printable stationery locally instead of custom foil printing.",
-          "Delegate one trusted friend as day-of timeline keeper."
+          "All-in per-guest cost written at the top of the list",
+          "Use after-fees catering prices, not menu prices",
+          "Every addition is priced, not just invited"
         ]
       },
       {
-        "heading": "Realistic DIY Rules",
+        "heading": "Rules Before Names",
         "paragraphs": [
-          "Pick at most 2 DIY projects (for example, bud-vase centerpieces and welcome signage) and finish them at least 1 week before the wedding."
+          "Agree the rules before discussing individuals: for example, plus-ones only for partners you have met or who live together; work colleagues only if you socialise outside work; children only for immediate family, or none, applied evenly. Written rules turn 'you cut my cousin' into 'the rule cut everyone in that category'.",
+          "Apply the same rules to both families. Fairness is what keeps the peace, even when the outcome disappoints someone."
+        ],
+        "bullets": [
+          "Plus-one rule written and applied evenly",
+          "Colleague rule: socialise outside work, or not invited",
+          "Children rule decided once, for everyone"
+        ]
+      },
+      {
+        "heading": "Tiers and the B-List Done Kindly",
+        "paragraphs": [
+          "Build three tiers: A-list you fund fully, B-list you add only if A-list declines arrive early, and if-space names you release without guilt. Send save-the-dates only to the A-list; B-list invitations go out with enough notice to be genuine, never as an obvious afterthought a week before.",
+          "Set the RSVP deadline three to four weeks before the wedding so B-list invitations and final catering numbers both have room to breathe."
+        ],
+        "bullets": [
+          "Save-the-dates only to the funded A-list",
+          "B-list invites with real notice, not last-minute",
+          "RSVP deadline 3–4 weeks out"
+        ]
+      },
+      {
+        "heading": "Scripts for Hard Conversations",
+        "paragraphs": [
+          "Keep explanations short, warm and final: 'We are keeping the wedding small — 50 people — so we could not include everyone we love. We would love to celebrate with you another way.' Offer a specific alternative: dinner, a picnic, a video call toast. Vague promises invite negotiation; kind clarity ends it.",
+          "Parents contributing money may expect list input; agree the number of seats each side controls before names are discussed, and hold the total cap together."
+        ],
+        "bullets": [
+          "Short, warm, final — no debating the cap",
+          "Offer a specific alternative celebration",
+          "Agree parent seat counts before names"
         ]
       }
     ],
     "checklist": [
-      "Set your firm total budget and maximum guest count first",
-      "Book venue and catering (usually 55–60% of total) before decor",
-      "Confirm venue rules on outside food, open flames, and teardown time",
-      "Keep a 5–10% contingency line for taxes, tips, and last-minute rentals"
+      "Write the cutting rules before naming any names",
+      "Build A-list, B-list and if-space tiers together",
+      "Apply plus-one and colleague rules equally to both families",
+      "Price each guest fully: food, seating, favour, cake",
+      "Send save-the-dates only to the funded tier"
     ],
     "table": {
-      "caption": "Modelled $8,500 Budget Wedding Breakdown (50 Guests Example)",
+      "caption": "Modelled Savings: Cutting 80 Guests to 50 (Example Prices)",
       "headers": [
-        "Category",
-        "Modelled Amount",
-        "% of Total",
-        "Notes"
+        "Saving Line",
+        "Modelled Saving",
+        "Math"
       ],
       "rows": [
         [
-          "Venue & Rentals",
-          "$2,200",
-          "25.9%",
-          "Community hall, park pavilion, or off-peak Friday"
+          "Catering",
+          "$1,680",
+          "30 guests x $56 modelled food cost"
         ],
         [
-          "Food & Non-Alcoholic Drinks",
-          "$2,800",
-          "32.9%",
-          "Drop-off buffet catering (~$56/guest)"
+          "Chairs, linens, tableware",
+          "$240",
+          "30 guests x $8 rental share"
         ],
         [
-          "Photography (4–6 hrs)",
-          "$1,400",
-          "16.5%",
-          "Ceremony + portraits + key reception moments"
+          "Favours",
+          "$42",
+          "30 guests x $1.40 cookie-bag example"
         ],
         [
-          "Attire & Alterations",
-          "$750",
-          "8.8%",
-          "Sample sale or off-the-rack + tailoring"
+          "Cake servings",
+          "$120",
+          "30 guests x $4 serving example"
         ],
         [
-          "Decor, Florals & Candles",
-          "$650",
-          "7.6%",
-          "Bud vases, greenery, and printable signage"
-        ],
-        [
-          "Music, License & Contingency",
-          "$700",
-          "8.2%",
-          "Curated playlist + PA rental + buffer"
-        ],
-        [
-          "TOTAL",
-          "$8,500",
-          "100%",
-          "All categories verified to sum to $8,500"
+          "TOTAL SAVED",
+          "$2,082",
+          "Before centrepiece and stationery savings"
         ]
       ],
-      "footnote": "Modelled planning example. Always request written quotes from local vendors before locking a budget."
+      "footnote": "Modelled example only. Your per-guest cost comes from your catering and rental quotes."
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Guest List Cutting Rules Without Family Drama?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "How much does cutting 30 guests save?",
+        "a": "$2,082 in this modelled example: $1,680 catering, $240 seating and tableware, $42 favours and $120 cake servings, before centrepiece and stationery savings."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "What plus-one rule is fairest?",
+        "a": "A common rule is plus-ones for partners you have met, live-in partners, and married or engaged guests — applied equally to both families and written down before names are discussed."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "Is a B-list rude?",
+        "a": "Not if handled kindly: B-list guests receive invitations with genuine notice after early declines, and never learn they were second wave. Send save-the-dates only to your funded A-list."
       }
     ],
     "relatedSlugs": [
@@ -1533,15 +1911,19 @@
     "keyFacts": [
       {
         "label": "Modelled Total",
-        "value": "$8,500–$10,000"
+        "value": "$6,200 example"
       },
       {
-        "label": "Guest Example",
-        "value": "30–50 guests"
+        "label": "Guests",
+        "value": "50"
       },
       {
-        "label": "Note",
-        "value": "Prices Vary by City"
+        "label": "Style",
+        "value": "Daytime garden"
+      },
+      {
+        "label": "Decor",
+        "value": "Pastel bud vases"
       }
     ],
     "publishedAt": "2026-12-21",
@@ -1549,99 +1931,135 @@
     "image": "/images/spring-garden-wedding-theme-on-a-budget.webp",
     "imageAlt": "Editorial guide cover for Spring Garden Wedding Theme on a Budget",
     "excerpt": "Pastel bud vases, linen napkins, and daytime cake-and-punch reception ideas.",
-    "intro": "Pastel bud vases, linen napkins, and daytime cake-and-punch reception ideas. Below you will find the complete step-by-step plan, practical measurements or estimates, and a printable checklist you can use right away.",
+    "intro": "Spring gives you free decor: daylight, blossom and green everywhere. This modelled $6,200 garden plan for 50 guests uses pastel bud vases, linen napkins and a daytime cake-and-punch style reception to keep costs down without losing the romance.",
     "honestyLabel": "Budget example / modelled plan only — not a real wedding. US average estimates; prices vary widely by city, season, and vendor.",
     "sections": [
       {
-        "heading": "Where the Biggest Savings Come From",
+        "heading": "Why Spring and Daytime Save Money",
         "paragraphs": [
-          "Pastel bud vases, linen napkins, and daytime cake-and-punch reception ideas. Guest count is the single largest lever in any wedding budget because every extra table adds catering, chairs, linens, and centerpieces.",
-          "Choosing a daytime brunch, Friday evening, or public park pavilion can free up thousands without sacrificing warmth."
+          "A daytime garden reception sidesteps three costs at once: lighting design, late-night venue hours and heavy evening catering. In this modelled example food is $44 per guest for a brunch or cake-and-punch style menu, and the venue line assumes a daytime pavilion rate with rain cover included.",
+          "Spring itself is the decor. Green lawns, blossom and long daylight mean your $450 decor line only needs to echo the setting — pastel bud vases, linen napkins and simple signage — not compete with it."
         ],
         "bullets": [
-          "Order printable stationery locally instead of custom foil printing.",
-          "Delegate one trusted friend as day-of timeline keeper."
+          "Daytime = cheaper venue hours and lighter catering",
+          "Let the garden be the backdrop, decor echoes it",
+          "Rain cover in the contract, not in your hopes"
         ]
       },
       {
-        "heading": "Realistic DIY Rules",
+        "heading": "The $450 Decor Plan",
         "paragraphs": [
-          "Pick at most 2 DIY projects (for example, bud-vase centerpieces and welcome signage) and finish them at least 1 week before the wedding."
+          "A modelled split: $150 for bud vases and glass (secondhand), $180 for seasonal grocery flowers in pastel tones, $70 for linen-look napkins or runners, and $50 for printable signage. That sums to $450, and the glass resells afterwards.",
+          "Choose flowers by palette, not variety: whatever pastel stems are freshest that week — tulips, ranunculus lookalikes, carnations, baby's breath — arranged two or three stems per vase."
+        ],
+        "bullets": [
+          "Palette over exact flower variety",
+          "Bud vases echo the garden, not fight it",
+          "Resell glass after the wedding"
+        ]
+      },
+      {
+        "heading": "Guest Comfort Outdoors",
+        "paragraphs": [
+          "Garden weddings fail on comfort, not beauty: no shade, no water, heels sinking into lawn, and pollen-sensitive guests with no warning. Plan shade for the ceremony, a visible water station from arrival, heel protectors or a firm path, and a note on the invitation that it is a lawn setting.",
+          "Check venue rules for stakes, confetti, sparklers and amplified sound, and confirm where the rain plan actually happens — a tent, a pavilion or indoors — with capacity for your full guest count."
+        ],
+        "bullets": [
+          "Shade + water from the first minute",
+          "Lawn warning on the invitation",
+          "Rain plan capacity equals guest count"
+        ]
+      },
+      {
+        "heading": "Timeline in Daylight",
+        "paragraphs": [
+          "A modelled flow: late-morning ceremony, group photos in open shade, brunch or cake-and-punch reception, toasts and cake by mid-afternoon. Portraits in soft spring light need no extra lighting gear, which is part of why four photography hours suffice in this example.",
+          "End while the light is still kind and let guests enjoy their evening. A shorter, brighter day often feels more luxurious than a long, expensive night."
+        ],
+        "bullets": [
+          "Ceremony late morning, reception by afternoon",
+          "Portraits in open shade, no lighting rental",
+          "Shorter day, lower vendor hours"
+        ]
+      },
+      {
+        "heading": "Mistakes to Avoid",
+        "paragraphs": [
+          "Booking a garden with no rain plan is the expensive classic; weather does not care about your theme. The second is evening timing in a garden, which reintroduces lighting, heating and bug costs the daytime plan avoided.",
+          "Finally, do not overspend on flowers to 'match' spring. The setting is already blooming; your money is better held as contingency for weather-driven rentals."
+        ],
+        "bullets": [
+          "No rain plan, no booking",
+          "Daytime keeps the savings; evening spends them",
+          "Contingency for weather rentals, not more flowers"
         ]
       }
     ],
     "checklist": [
-      "Set your firm total budget and maximum guest count first",
-      "Book venue and catering (usually 55–60% of total) before decor",
-      "Confirm venue rules on outside food, open flames, and teardown time",
-      "Keep a 5–10% contingency line for taxes, tips, and last-minute rentals"
+      "Book garden venue with a rain plan in the contract",
+      "Choose daytime timing to cut lighting and alcohol costs",
+      "Use seasonal grocery flowers in a pastel palette",
+      "Plan shade, water and sunscreen for guests",
+      "Confirm ground rules for heels, stakes and confetti"
     ],
     "table": {
-      "caption": "Modelled $8,500 Budget Wedding Breakdown (50 Guests Example)",
+      "caption": "Modelled Spring Garden Wedding Budget (50 Guests Example)",
       "headers": [
         "Category",
         "Modelled Amount",
-        "% of Total",
         "Notes"
       ],
       "rows": [
         [
-          "Venue & Rentals",
+          "Garden venue / pavilion",
+          "$1,500",
+          "Daytime rate example, rain cover included"
+        ],
+        [
+          "Food & non-alcoholic drinks",
           "$2,200",
-          "25.9%",
-          "Community hall, park pavilion, or off-peak Friday"
+          "$44/guest x 50, brunch or cake-and-punch style"
         ],
         [
-          "Food & Non-Alcoholic Drinks",
-          "$2,800",
-          "32.9%",
-          "Drop-off buffet catering (~$56/guest)"
+          "Photography (4 hrs)",
+          "$1,100",
+          "Ceremony, portraits, first reception hour"
         ],
         [
-          "Photography (4–6 hrs)",
-          "$1,400",
-          "16.5%",
-          "Ceremony + portraits + key reception moments"
+          "Attire & alterations",
+          "$600",
+          "Light fabrics, off-the-rack + tailoring"
         ],
         [
-          "Attire & Alterations",
-          "$750",
-          "8.8%",
-          "Sample sale or off-the-rack + tailoring"
+          "Decor & flowers",
+          "$450",
+          "Pastel bud vases, linen napkins, signage"
         ],
         [
-          "Decor, Florals & Candles",
-          "$650",
-          "7.6%",
-          "Bud vases, greenery, and printable signage"
-        ],
-        [
-          "Music, License & Contingency",
-          "$700",
-          "8.2%",
-          "Curated playlist + PA rental + buffer"
+          "Music, license & contingency",
+          "$350",
+          "Playlist + PA, license, buffer"
         ],
         [
           "TOTAL",
-          "$8,500",
-          "100%",
-          "All categories verified to sum to $8,500"
+          "$6,200",
+          "Lines above sum to $6,200"
         ]
       ],
-      "footnote": "Modelled planning example. Always request written quotes from local vendors before locking a budget."
+      "footnote": "Modelled planning example only — not a real wedding. Venue and catering prices vary by city and season."
     },
     "faqs": [
       {
-        "q": "How long does it take to complete Spring Garden Wedding Theme on a Budget?",
-        "a": "Most readers can work through the core setup in one focused 20 to 45 minute session, then adjust details over the first week."
+        "q": "How much does this spring garden wedding cost?",
+        "a": "$6,200 in the modelled example for 50 guests, with a daytime pavilion venue, brunch-style catering at $44 per guest, four hours of photography and $450 of decor."
       },
       {
-        "q": "Do I need expensive supplies to start?",
-        "a": "No. Start with what you already have at home and only buy missing essentials after measuring your space or reviewing your weekly routine."
+        "q": "What if it rains?",
+        "a": "Your venue contract needs a rain plan with capacity for all 50 guests — tent, pavilion or indoor room — agreed before signing, not improvised on the week."
       },
       {
-        "q": "Can I print or save the checklist?",
-        "a": "Yes. Use the Print button on the checklist or template box above to save a clean PDF or print a copy without navigation clutter."
+        "q": "Which flowers suit a spring garden budget?",
+        "a": "Seasonal grocery stems in a pastel palette: tulips, carnations, baby's breath and greenery, two or three stems per bud vase. Buy by palette, not exact variety."
       }
     ],
     "relatedSlugs": [

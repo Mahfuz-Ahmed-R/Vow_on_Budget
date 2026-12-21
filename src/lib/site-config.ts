@@ -34,4 +34,4 @@ export const SITE_CONFIG = {
     }
   ]
 } as const;
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://vow-on-budget.vercel.app').replace(/\/+$/, '');
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://vow-on-budget.pages.dev').replace(/\/+$/, '');
