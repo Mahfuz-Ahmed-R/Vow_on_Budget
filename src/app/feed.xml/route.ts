@@ -1,6 +1,8 @@
 import { getAllPosts } from "@/lib/posts";
 import { SITE_CONFIG, SITE_URL } from "@/lib/site-config";
 
+export const dynamic = "force-static";
+
 export async function GET() {
   const posts = getAllPosts();
   const items = posts
