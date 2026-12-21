@@ -1,0 +1,3 @@
+# ads.txt for Vow on Budget
+# Add your authorized AdSense publisher line below once approved on a custom domain.
+# Example: google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
