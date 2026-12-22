@@ -182,46 +182,51 @@ export default async function ArticlePage({ params }: Props) {
           </nav>
         )}
 
-        {post.sections.map((sec, idx) => {
-          const breakPost =
-            idx === 0 ? related[0] : idx === 2 ? related[1] : undefined;
-          return (
-            <div key={idx}>
-              <section id={`sec-${idx}`} className="article-section">
-                <h2>{sec.heading}</h2>
-                {sec.paragraphs.map((p, pIdx) => (
-                  <p key={pIdx}>{p}</p>
-                ))}
-                {sec.bullets && sec.bullets.length > 0 && (
-                  <ul>
-                    {sec.bullets.map((b, bIdx) => (
-                      <li key={bIdx}>{b}</li>
-                    ))}
-                  </ul>
-                )}
-              </section>
-              {breakPost && (
-                <figure className="image-break">
-                  <Link href={`/${SITE_CONFIG.postRoute}/${breakPost.slug}`}>
-                    <Image
-                      src={breakPost.image}
-                      alt={breakPost.imageAlt}
-                      width={1200}
-                      height={760}
-                    />
-                  </Link>
-                  <figcaption>
-                    Editorial cover from our guide{" "}
-                    <Link href={`/${SITE_CONFIG.postRoute}/${breakPost.slug}`}>
-                      {breakPost.title}
-                    </Link>{" "}
-                    — an illustration, not a real wedding photo.
-                  </figcaption>
-                </figure>
+        {post.sections.map((sec, idx) => (
+          <div key={idx}>
+            <section id={`sec-${idx}`} className="article-section">
+              <h2>{sec.heading}</h2>
+              {sec.paragraphs.map((p, pIdx) => (
+                <p key={pIdx}>{p}</p>
+              ))}
+              {sec.bullets && sec.bullets.length > 0 && (
+                <ul>
+                  {sec.bullets.map((b, bIdx) => (
+                    <li key={bIdx}>{b}</li>
+                  ))}
+                </ul>
               )}
-            </div>
-          );
-        })}
+            </section>
+            {idx === 1 && (
+              <figure className="image-break">
+                <Image
+                  src={`/images/${post.slug}-middle.webp`}
+                  alt={`${post.imageAlt} — detail view`}
+                  width={1200}
+                  height={800}
+                />
+                <figcaption>
+                  Detail view from this guide&apos;s editorial illustration — not a photograph of a
+                  real wedding.
+                </figcaption>
+              </figure>
+            )}
+            {idx === post.sections.length - 1 && (
+              <figure className="image-break">
+                <Image
+                  src={`/images/${post.slug}-end.webp`}
+                  alt={`${post.title} — editorial collage with related ${post.category} ideas`}
+                  width={1200}
+                  height={800}
+                />
+                <figcaption>
+                  Editorial collage from this guide and related {post.category} guides — an
+                  illustration, not a real wedding photo.
+                </figcaption>
+              </figure>
+            )}
+          </div>
+        ))}
 
         {post.faqs.length > 0 && (
           <section className="tool-box" id="faq">
