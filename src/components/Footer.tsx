@@ -1,3 +1,4 @@
+﻿import SocialShare from "@/components/SocialShare";
 import Link from "next/link";
 import { SITE_CONFIG } from "@/lib/site-config";
 
@@ -14,6 +15,7 @@ export function Footer() {
             <p style={{ fontSize: "0.84rem", color: "var(--muted)" }}>
               Pinterest: {SITE_CONFIG.pinterest}
             </p>
+            <SocialShare compact label="Share with friends" />
           </div>
 
           <div>
@@ -39,9 +41,10 @@ export function Footer() {
           </div>
         </div>
         <div style={{ marginTop: "24px", paddingTop: "16px", borderTop: "1px solid var(--line)", fontSize: "0.84rem", color: "var(--muted)" }}>
-          © {new Date().getFullYear()} {SITE_CONFIG.brand}. All rights reserved.
+          Â© {new Date().getFullYear()} {SITE_CONFIG.brand}. All rights reserved.
         </div>
       </div>
     </footer>
   );
 }
+

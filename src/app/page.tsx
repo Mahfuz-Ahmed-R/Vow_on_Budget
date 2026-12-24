@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getAllPosts } from "@/lib/posts";
 import { websiteJsonLd } from "@/lib/ld";
 import { SITE_CONFIG } from "@/lib/site-config";
+import { CountUp, HeroSlideshow, StatText, type SlideItem } from "@/components/MotionPrimitives";
 
 const METHOD_STEPS = [
   {
@@ -38,6 +39,14 @@ export default function HomePage() {
     { value: String(checklistCount), label: "Printable-style checklists" },
   ];
 
+  const slides: SlideItem[] = (collage.length ? collage : posts.slice(0, 4)).map((post) => ({
+    src: post.image,
+    alt: post.imageAlt,
+    caption: `${post.title} · ${post.readTime}`,
+    href: `/${SITE_CONFIG.postRoute}/${post.slug}`,
+  }));
+  const marqueeText = posts.map((p) => p.title.toUpperCase()).join("  ·  ") + "  ·  ";
+
   return (
     <>
       <script
@@ -49,14 +58,16 @@ export default function HomePage() {
         <div className="wrap">
           <div className="hero-grid">
             <div>
-              <p className="kicker">{SITE_CONFIG.niche}</p>
-              <h1>{SITE_CONFIG.heroTitle}</h1>
-              <p className="lede hero-lede">{SITE_CONFIG.heroSubtitle}</p>
-              <p className="hero-note">
+              <p className="kicker fade-up" style={{ animationDelay: "0.05s" }}>
+                {SITE_CONFIG.niche} · <CountUp target={posts.length} /> guides
+              </p>
+              <h1 className="fade-up" style={{ animationDelay: "0.12s" }}>{SITE_CONFIG.heroTitle}</h1>
+              <p className="lede hero-lede fade-up" style={{ animationDelay: "0.2s" }}>{SITE_CONFIG.heroSubtitle}</p>
+              <p className="hero-note fade-up" style={{ animationDelay: "0.24s" }}>
                 Every budget here is a clearly labelled modelled example with line items that add
                 up — never a real wedding dressed up as one.
               </p>
-              <form action={`/${SITE_CONFIG.postRoute}`} method="get" className="search-row" role="search">
+              <form action={`/${SITE_CONFIG.postRoute}`} method="get" className="search-row fade-up" style={{ animationDelay: "0.3s" }} role="search">
                 <input
                   type="search"
                   name="q"
@@ -65,37 +76,27 @@ export default function HomePage() {
                 />
                 <button type="submit" className="btn-primary">Search</button>
               </form>
-              <div className="stat-strip" aria-label="Site highlights">
+              <div className="stat-strip fade-up" style={{ animationDelay: "0.36s" }} aria-label="Site highlights">
                 {stats.map((s) => (
                   <div key={s.label} className="stat-box">
-                    <strong>{s.value}</strong>
+                    <strong><StatText value={s.value} /></strong>
                     <span>{s.label}</span>
                   </div>
                 ))}
               </div>
             </div>
 
-            <div className="hero-collage" aria-label="Editorial covers from our wedding guides">
-              {collage.map((post, i) => (
-                <Link
-                  key={post.slug}
-                  href={`/${SITE_CONFIG.postRoute}/${post.slug}`}
-                  className={`collage-tile${i === 0 ? " collage-main" : ""}`}
-                >
-                  <Image
-                    src={post.image}
-                    alt={post.imageAlt}
-                    width={900}
-                    height={700}
-                    priority={i === 0}
-                  />
-                  <span className="collage-label">{post.category}</span>
-                </Link>
-              ))}
-            </div>
+            <HeroSlideshow slides={slides} ariaLabel="Editorial covers from our wedding guides" />
           </div>
         </div>
       </section>
+
+      <div className="marquee" aria-hidden="true">
+        <div className="marquee-track">
+          <span>{marqueeText}</span>
+          <span>{marqueeText}</span>
+        </div>
+      </div>
 
       <section className="section">
         <div className="wrap">
@@ -136,7 +137,15 @@ export default function HomePage() {
             {SITE_CONFIG.categories.map((cat) => {
               const inCat = posts.filter((p) => p.categorySlug === cat.slug);
               const coverPost = inCat[0];
-              return (
+              const slides: SlideItem[] = (collage.length ? collage : posts.slice(0, 4)).map((post) => ({
+    src: post.image,
+    alt: post.imageAlt,
+    caption: `${post.title} · ${post.readTime}`,
+    href: `/${SITE_CONFIG.postRoute}/${post.slug}`,
+  }));
+  const marqueeText = posts.map((p) => p.title.toUpperCase()).join("  ·  ") + "  ·  ";
+
+  return (
                 <Link key={cat.slug} href={`/category/${cat.slug}`} className="cat-tile cat-tile-img">
                   {coverPost && (
                     <Image src={coverPost.image} alt={coverPost.imageAlt} width={700} height={420} />

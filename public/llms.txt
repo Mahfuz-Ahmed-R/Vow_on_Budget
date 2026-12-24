@@ -1,4 +1,4 @@
-# Vow on Budget
+﻿# Vow on Budget
 
 > Realistic wedding budget breakdowns, planning checklists, and affordable DIY decor guides.
 
@@ -25,3 +25,8 @@ Vow on Budget creates transparent, itemized wedding budget examples and practica
 - Candlelit Reception Decor on a Small Budget: /blog/candlelit-reception-decor-on-a-small-budget
 - Guest List Cutting Rules Without Family Drama: /blog/guest-list-cutting-rules-without-family-drama
 - Spring Garden Wedding Theme on a Budget: /blog/spring-garden-wedding-theme-on-a-budget
+
+## Sitemap & Feed
+- [XML Sitemap](https://vow-on-budget.pages.dev/sitemap.xml)
+- [RSS Feed](https://vow-on-budget.pages.dev/feed.xml)
+
